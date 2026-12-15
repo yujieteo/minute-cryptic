@@ -1,0 +1,12 @@
+{
+  "name": "minute-cryptic",
+  "version": "1.0.0",
+  "description": "One-minute single-word Guardian cryptic crossword trainer powered by a Math Academy Way HSRS/FIRe knowledge graph, Ximenean parse-AST verifier, and Joe Hudson's anti-procrastination loop.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test",
+    "verify": "bun run scripts/verify-corpus.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}
