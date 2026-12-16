@@ -359,19 +359,28 @@ export function selectNextClue(
   const lastSetter = state.recentSetters[0] ?? null;
 
   const pickBestClue = (candidates: readonly CuratedClue[]): CuratedClue => {
-    const fresh = candidates.filter((c) => !recentIds.has(c.id));
-    const pool = fresh.length > 0 ? fresh : candidates;
+    const solvedSet = new Set(state.solvedClueIds);
+    const unsolved = candidates.filter((c) => !solvedSet.has(c.id));
+    const base = unsolved.length > 0 ? unsolved : candidates;
+    const fresh = base.filter((c) => !recentIds.has(c.id));
+    const pool = fresh.length > 0 ? fresh : base;
     const variedSetter = pool.filter((c) => c.setter !== lastSetter);
     const finalPool = variedSetter.length > 0 ? variedSetter : pool;
-    // Prefer gentle difficulty on unseen/early nodes, rising with node reps
-    return [...finalPool].sort((a, b) => {
-      const repsA = state.nodes[a.node].reps;
-      const targetDiff = repsA < 1.2 ? 1 : repsA < 2.5 ? 2 : 3;
-      const distA = Math.abs(a.difficulty - targetDiff);
-      const distB = Math.abs(b.difficulty - targetDiff);
-      if (distA !== distB) return distA - distB;
-      return a.id.localeCompare(b.id);
-    })[0]!;
+    // Prefer mechanically proven clues & gentle difficulty on early nodes, rising with reps
+    let best = finalPool[0]!;
+    let bestScore = Infinity;
+    for (let i = 0; i < finalPool.length; i++) {
+      const c = finalPool[i]!;
+      const reps = state.nodes[c.node].reps;
+      const targetDiff = reps < 1.2 ? 1 : reps < 2.5 ? 2 : 3;
+      const score = Math.abs(c.difficulty - targetDiff) * 4 + (c.proven ? 0 : 2);
+      if (score < bestScore) {
+        bestScore = score;
+        best = c;
+        if (score === 0) break;
+      }
+    }
+    return best;
   };
 
   if (options.focusNode) {

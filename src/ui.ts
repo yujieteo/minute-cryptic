@@ -27,9 +27,10 @@ import {
 } from "./hudson.ts";
 import {
   NODE_MAP,
-  SETTERS,
   SETTER_MAP,
   SYLLABUS_NODES,
+  decodeCompactCorpus,
+  type CompactCorpusFile,
   type CorpusFile,
   type CuratedClue,
   type NodeId,
@@ -126,7 +127,10 @@ export const WORKBENCH_CSS = `
 .mc-picker-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 6px; }
 .mc-picker-title { font-size: var(--text); font-weight: 600; color: var(--ink); }
 .mc-picker-rule { margin: 0 0 10px; font-size: 0.8125rem; color: var(--muted); }
-.mc-ex-list { display: grid; gap: 4px; max-height: 290px; overflow-y: auto; }
+.mc-search { width: 100%; min-height: 38px; margin: 0 0 8px; padding: 6px 10px; font: 0.8125rem/1.4 var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--gray7); border-radius: var(--radius); }
+.mc-search:focus-visible { outline: 2px solid transparent; box-shadow: var(--focus-ring); border-color: var(--ink); }
+.mc-more { margin-top: 8px; width: 100%; }
+.mc-ex-list { display: grid; gap: 4px; max-height: 300px; overflow-y: auto; }
 .mc-ex-btn { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto; align-items: baseline; gap: 8px; width: 100%; min-height: 40px; padding: 7px 10px; text-align: left; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); cursor: pointer; font: 400 0.8125rem/1.4 var(--sans); color: var(--ink); transition: transform var(--press-duration) var(--ease-out), background-color 150ms var(--ease-out), border-color 150ms var(--ease-out); }
 @media (hover: hover) and (pointer: fine) { .mc-ex-btn:hover { background: var(--gray2); border-color: var(--gray7); } }
 .mc-ex-btn[data-active="true"] { border-color: var(--ink); background: var(--gray3); }
@@ -323,24 +327,66 @@ export interface MountOptions {
   dataUrl: string;
 }
 
+async function fetchCorpus(dataUrl: string): Promise<CuratedClue[]> {
+  const resp = await fetch(dataUrl);
+  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+  let rawText: string;
+  if (dataUrl.endsWith(".gz")) {
+    const buf = await resp.arrayBuffer();
+    const bytes = new Uint8Array(buf);
+    // OpenBSD httpd or proxies may send raw gzip bytes; sniff gzip magic 0x1f 0x8b
+    if (bytes.length >= 2 && bytes[0] === 0x1f && bytes[1] === 0x8b && "DecompressionStream" in globalThis) {
+      const ds = new DecompressionStream("gzip");
+      const stream = new Response(bytes).body!.pipeThrough(ds);
+      rawText = await new Response(stream).text();
+    } else {
+      rawText = new TextDecoder().decode(bytes);
+    }
+  } else {
+    rawText = await resp.text();
+  }
+  const parsed = JSON.parse(rawText) as CorpusFile | CompactCorpusFile;
+  if ("rows" in parsed && Array.isArray(parsed.rows)) {
+    return decodeCompactCorpus(parsed);
+  }
+  return (parsed as CorpusFile).clues;
+}
+
 export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promise<void> {
   installStyles();
   root.className = "mc";
   root.textContent = "Loading…";
 
-  let corpus: CorpusFile;
+  let clues: CuratedClue[];
   try {
-    const resp = await fetch(dataUrl);
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    corpus = (await resp.json()) as CorpusFile;
+    clues = await fetchCorpus(dataUrl);
   } catch (err) {
     root.textContent = `Could not load clues (${err instanceof Error ? err.message : "network error"}).`;
     return;
   }
 
+  // Pre-index O(1) lookup tables once for 10,000+ clues
+  const cluesByNode = new Map<NodeId, CuratedClue[]>();
+  const cluesBySetter = new Map<string, CuratedClue[]>();
+  for (const n of SYLLABUS_NODES) cluesByNode.set(n.id, []);
+  for (const c of clues) {
+    cluesByNode.get(c.node)?.push(c);
+    const list = cluesBySetter.get(c.setter);
+    if (list) list.push(c);
+    else cluesBySetter.set(c.setter, [c]);
+  }
+  const allSetters = [...cluesBySetter.keys()].sort((a, b) => {
+    const aFav = SETTER_MAP.has(a) ? 0 : 1;
+    const bFav = SETTER_MAP.has(b) ? 0 : 1;
+    if (aFav !== bFav) return aFav - bFav;
+    return (cluesBySetter.get(b)?.length ?? 0) - (cluesBySetter.get(a)?.length ?? 0);
+  });
+
   let state = loadState();
   let view: ViewMode = "play";
   let selectedTreeNode: NodeId = "anagram";
+  let treeQuery = "";
+  let treeLimit = 25;
   let focusNode: NodeId | null = null;
   let focusSetter: SetterName | null = null;
   let enjoyMode = false;
@@ -348,7 +394,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
   let chosenFeeling = NOW_FEELINGS[0]!.id;
   let chosenAvoided = AVOIDED_FEELINGS[0]!.id;
 
-  let current: SelectedClue = selectNextClue(state, corpus.clues, Date.now());
+  let current: SelectedClue = selectNextClue(state, clues, Date.now());
   let elapsedSec = 0;
   let wrongTries = 0;
   let stepDefShown = false;
@@ -408,7 +454,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     const tabDefs: Array<{ id: ViewMode; label: string }> = [
       { id: "play", label: "Play" },
       { id: "tree", label: "Syllabus tree" },
-      { id: "setters", label: `Setters (${SETTERS.length})` },
+      { id: "setters", label: `Setters (${allSetters.length})` },
     ];
     for (const t of tabDefs) {
       const tb = btn(t.label, "mc-tab");
@@ -443,7 +489,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
       right.append(clockEl, enjoyBtn, stuckBtn);
     } else {
       const solvedCount = state.solvedClueIds.length;
-      right.append(el("span", "mc-clock", `${solvedCount}/${corpus.clues.length} solved`));
+      right.append(el("span", "mc-clock", `${solvedCount.toLocaleString("en-US")}/${clues.length.toLocaleString("en-US")} solved`));
     }
 
     top.append(tabs, right);
@@ -648,7 +694,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     } else {
       const nextBtn = btn("Next →", "button mc-primary");
       nextBtn.addEventListener("click", () => {
-        loadClue(selectNextClue(state, corpus.clues, Date.now(), { focusNode, focusSetter }));
+        loadClue(selectNextClue(state, clues, Date.now(), { focusNode, focusSetter }));
       });
       leftGroup.append(nextBtn);
     }
@@ -723,7 +769,8 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
           guide,
         );
         const p2 = el("p", "", clue.explanation);
-        const p3 = el("p", "mc-tag-ast", formatParseEquation(clue.parse));
+        const eqText = clue.parse ? formatParseEquation(clue.parse) : (clue.parseEquation ?? "");
+        const p3 = el("p", "mc-tag-ast", eqText);
         box.append(p1, p2, p3);
 
         if (lastFlows.length > 0) {
@@ -788,7 +835,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
       clear.addEventListener("click", () => {
         focusNode = null;
         focusSetter = null;
-        loadClue(selectNextClue(state, corpus.clues, Date.now()));
+        loadClue(selectNextClue(state, clues, Date.now()));
       });
       fBar.append(el("span", "", label), clear);
       stage.append(fBar);
@@ -871,8 +918,8 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
       const mem = state.nodes[node.id];
       const unlocked = isNodeUnlocked(state, node.id);
       const rec = recallAt(mem, nowMs);
-      const cluesInNode = corpus.clues.filter((cl) => cl.node === node.id);
-      const solvedInNode = cluesInNode.filter((cl) => solvedSet.has(cl.id)).length;
+      const cluesInNode = cluesByNode.get(node.id) ?? [];
+      const solvedInNode = cluesInNode.reduce((acc, cl) => acc + (solvedSet.has(cl.id) ? 1 : 0), 0);
 
       const status =
         mem.needsRemediation || (mem.reps > 0 && rec < 0.85)
@@ -902,6 +949,8 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
 
       const selectThis = (): void => {
         selectedTreeNode = node.id;
+        treeQuery = "";
+        treeLimit = 25;
         render();
       };
       g.addEventListener("click", selectThis);
@@ -917,11 +966,15 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     wrap.append(svg);
     frag.append(wrap);
 
-    // Exercise picker for selected syllabus node
+    // Exercise picker for selected syllabus node (fast search + pagination for 10k clues)
     const selInfo = NODE_MAP.get(selectedTreeNode)!;
-    const nodeClues = corpus.clues
-      .filter((cl) => cl.node === selectedTreeNode)
-      .sort((a, b) => a.difficulty - b.difficulty || a.clue.length - b.clue.length);
+    const allNodeClues = cluesByNode.get(selectedTreeNode) ?? [];
+    const q = treeQuery.trim().toLowerCase();
+    const filteredClues = q
+      ? allNodeClues.filter(
+          (cl) => cl.clue.toLowerCase().includes(q) || cl.setter.toLowerCase().includes(q),
+        )
+      : allNodeClues;
 
     const picker = el("section", "mc-picker");
     picker.setAttribute("aria-label", `Exercises for ${selInfo.title}`);
@@ -933,7 +986,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     guide.rel = "noopener noreferrer";
     titleWrap.append(
       el("span", "mc-picker-title", selInfo.title),
-      document.createTextNode(` · ${nodeClues.length} clues · `),
+      document.createTextNode(` · ${allNodeClues.length.toLocaleString("en-US")} clues · `),
       guide,
     );
 
@@ -941,7 +994,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     drillBtn.addEventListener("click", () => {
       focusNode = selectedTreeNode;
       focusSetter = null;
-      loadClue(selectNextClue(state, corpus.clues, Date.now(), { focusNode, focusSetter }), true);
+      loadClue(selectNextClue(state, clues, Date.now(), { focusNode, focusSetter }), true);
     });
 
     pHead.append(titleWrap, drillBtn);
@@ -955,26 +1008,60 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     picker.append(ruleLine);
 
     const exList = el("div", "mc-ex-list");
-    for (const cl of nodeClues) {
-      const solved = solvedSet.has(cl.id);
-      const row = el("button", "mc-ex-btn");
-      row.type = "button";
-      row.dataset.active = String(current.clue.id === cl.id);
+    const renderExList = (): void => {
+      exList.replaceChildren();
+      const needle = treeQuery.trim().toLowerCase();
+      const matched = needle
+        ? allNodeClues.filter(
+            (cl) => cl.clue.toLowerCase().includes(needle) || cl.setter.toLowerCase().includes(needle),
+          )
+        : allNodeClues;
+      const slice = matched.slice(0, treeLimit);
+      for (const cl of slice) {
+        const solved = solvedSet.has(cl.id);
+        const row = el("button", "mc-ex-btn");
+        row.type = "button";
+        row.dataset.active = String(current.clue.id === cl.id);
 
-      const mark = el("span", "mc-ex-mark", solved ? "✓" : "○");
-      mark.dataset.solved = String(solved);
-      const text = el("span", "mc-ex-clue", cl.clue);
-      const meta = el("span", "mc-ex-meta", cl.setter);
+        const mark = el("span", "mc-ex-mark", solved ? "✓" : "○");
+        mark.dataset.solved = String(solved);
+        const text = el("span", "mc-ex-clue", cl.clue);
+        const meta = el("span", "mc-ex-meta", cl.setter);
 
-      row.append(mark, text, meta);
-      row.addEventListener("click", () => {
-        focusNode = selectedTreeNode;
-        focusSetter = null;
-        loadClue({ clue: cl, reason: "focus", reasonLabel: selInfo.shortTitle }, true);
+        row.append(mark, text, meta);
+        row.addEventListener("click", () => {
+          focusNode = selectedTreeNode;
+          focusSetter = null;
+          loadClue({ clue: cl, reason: "focus", reasonLabel: selInfo.shortTitle }, true);
+        });
+        exList.append(row);
+      }
+      if (matched.length > slice.length) {
+        const more = btn(`Show 25 more (${matched.length - slice.length} left)`, "button mc-mini mc-more");
+        more.addEventListener("click", () => {
+          treeLimit += 25;
+          renderExList();
+        });
+        exList.append(more);
+      }
+    };
+
+    if (allNodeClues.length > 15) {
+      const search = el("input", "mc-search");
+      search.type = "search";
+      search.placeholder = `Filter ${allNodeClues.length.toLocaleString("en-US")} clues or setter…`;
+      search.value = treeQuery;
+      search.setAttribute("aria-label", `Filter ${selInfo.title} clues`);
+      search.addEventListener("input", () => {
+        treeQuery = search.value;
+        treeLimit = 25;
+        renderExList();
       });
-      exList.append(row);
+      picker.append(search);
     }
 
+    void filteredClues;
+    renderExList();
     picker.append(exList);
     frag.append(picker);
     return frag;
@@ -983,28 +1070,34 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
   const renderSetters = (): HTMLElement => {
     const solvedSet = new Set(state.solvedClueIds);
     const list = el("section", "mc-setters");
-    list.setAttribute("aria-label", "Guardian favourite setters");
+    list.setAttribute("aria-label", "Guardian setters");
 
-    for (const s of SETTERS) {
-      const clues = corpus.clues.filter((c) => c.setter === s.name);
-      if (clues.length === 0) continue;
-      const done = clues.filter((c) => solvedSet.has(c.id)).length;
+    for (const setterName of allSetters) {
+      const sClues = cluesBySetter.get(setterName) ?? [];
+      if (sClues.length === 0) continue;
+      const profile = SETTER_MAP.get(setterName);
+      const done = sClues.reduce((acc, c) => acc + (solvedSet.has(c.id) ? 1 : 0), 0);
 
       const card = el("div", "mc-setter-card");
       const info = el("div", "mc-setter-info");
       const topLine = el("div");
-      const link = el("a", "mc-setter", `${s.name} ↗`);
-      link.href = s.guardianProfileUrl;
+      const link = el("a", "mc-setter", `${setterName} ↗`);
+      link.href = profile?.guardianProfileUrl ?? `https://www.theguardian.com/profile/${setterName.toLowerCase()}`;
       link.rel = "noopener noreferrer";
-      topLine.append(link, document.createTextNode(` · ${s.difficulty} · ${done}/${clues.length}`));
-      info.append(topLine, el("span", "mc-setter-sub", s.styleNote));
+      const diffLabel = profile ? ` · ${profile.difficulty}` : "";
+      topLine.append(
+        link,
+        document.createTextNode(`${diffLabel} · ${done}/${sClues.length.toLocaleString("en-US")}`),
+      );
+      info.append(topLine);
+      if (profile) info.append(el("span", "mc-setter-sub", profile.styleNote));
 
       const drill = btn("Play →", "button mc-mini");
-      drill.dataset.active = String(focusSetter === s.name);
+      drill.dataset.active = String(focusSetter === setterName);
       drill.addEventListener("click", () => {
-        focusSetter = s.name;
+        focusSetter = setterName;
         focusNode = null;
-        loadClue(selectNextClue(state, corpus.clues, Date.now(), { focusNode, focusSetter }), true);
+        loadClue(selectNextClue(state, clues, Date.now(), { focusNode, focusSetter }), true);
       });
 
       card.append(info, drill);

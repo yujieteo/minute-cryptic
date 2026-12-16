@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "generatedAt": "2026-12-16",
+  "totalClues": 10000,
+  "mechanicallyProven": 4231,
+  "setterCount": 37,
+  "nodeCounts": {
+    "hidden": 720,
+    "double-def": 1318,
+    "acrostic": 139,
+    "alternation": 129,
+    "anagram": 1712,
+    "reversal": 443,
+    "homophone": 234,
+    "abbreviations": 954,
+    "charade": 1882,
+    "deletion": 279,
+    "container": 810,
+    "substitution": 80,
+    "cryptic-def": 353,
+    "spoonerism": 39,
+    "cycling": 15,
+    "compound-container": 291,
+    "compound-anagram": 373,
+    "compound-charade": 229
+  },
+  "dataFile": "clues.json.gz",
+  "gzipBytes": 674345
+}

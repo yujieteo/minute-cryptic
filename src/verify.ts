@@ -230,19 +230,21 @@ export function verifyClue(clue: CuratedClue): string[] {
     }
   }
 
-  try {
-    const computed = evaluateOp(clue.parse);
-    if (computed !== clue.answer) {
-      errors.push(`${clue.id}: parse AST evaluated to "${computed}", expected "${clue.answer}"`);
+  if (clue.parse) {
+    try {
+      const computed = evaluateOp(clue.parse);
+      if (computed !== clue.answer) {
+        errors.push(`${clue.id}: parse AST evaluated to "${computed}", expected "${clue.answer}"`);
+      }
+    } catch (err) {
+      errors.push(`${clue.id}: parse AST error — ${err instanceof Error ? err.message : String(err)}`);
     }
-  } catch (err) {
-    errors.push(`${clue.id}: parse AST error — ${err instanceof Error ? err.message : String(err)}`);
-  }
 
-  for (const ind of collectIndicators(clue.parse)) {
-    const indNorm = normalizeForSubstring(ind);
-    if (indNorm && !clueNorm.includes(indNorm)) {
-      errors.push(`${clue.id}: indicator "${ind}" not found verbatim in clue "${clue.clue}"`);
+    for (const ind of collectIndicators(clue.parse)) {
+      const indNorm = normalizeForSubstring(ind);
+      if (indNorm && !clueNorm.includes(indNorm)) {
+        errors.push(`${clue.id}: indicator "${ind}" not found verbatim in clue "${clue.clue}"`);
+      }
     }
   }
 

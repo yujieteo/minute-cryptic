@@ -1,6 +1,7 @@
 import { expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
 import {
   createInitialState,
   downwardEncompassings,
@@ -14,7 +15,7 @@ import {
   upwardDependents,
 } from "../src/fire.ts";
 import { AVOIDED_FEELINGS, NOW_FEELINGS, buildDoubleBlindReset, noShameMessage, paceWhisper } from "../src/hudson.ts";
-import { SETTERS, SYLLABUS_NODES, type CorpusFile } from "../src/schema.ts";
+import { SETTERS, SYLLABUS_NODES, decodeCompactCorpus, type CompactCorpusFile, type CorpusFile } from "../src/schema.ts";
 import { WORKBENCH_CSS } from "../src/ui.ts";
 import { evaluateOp, formatParseEquation, verifyClue, verifyKnowledgeGraph } from "../src/verify.ts";
 
@@ -36,8 +37,24 @@ test("every curated Guardian clue passes deterministic Ximenean parse-AST verifi
   expect(ids.size).toBe(corpus.clues.length);
 
   for (const clue of corpus.clues) {
-    expect(evaluateOp(clue.parse)).toBe(clue.answer);
-    expect(formatParseEquation(clue.parse).length).toBeGreaterThan(3);
+    expect(clue.parse).toBeDefined();
+    expect(evaluateOp(clue.parse!)).toBe(clue.answer);
+    expect(formatParseEquation(clue.parse!).length).toBeGreaterThan(3);
+  }
+});
+
+test("10,000-clue gzipped Guardian corpus decodes cleanly with valid enumerations, definitions, and full syllabus coverage", () => {
+  const gz = readFileSync(join(import.meta.dir, "..", "data", "clues.json.gz"));
+  const compact = JSON.parse(gunzipSync(gz).toString("utf8")) as CompactCorpusFile;
+  const decoded = decodeCompactCorpus(compact);
+  expect(decoded.length).toBe(10_000);
+  expect(new Set(decoded.map((c) => c.id)).size).toBe(10_000);
+  expect(new Set(decoded.map((c) => c.node)).size).toBe(SYLLABUS_NODES.length);
+  expect(decoded.filter((c) => c.proven).length).toBeGreaterThan(4000);
+  for (const c of decoded) {
+    expect(/^[A-Z]{4,12}$/.test(c.answer)).toBe(true);
+    expect(c.clue.endsWith(`(${c.answer.length})`)).toBe(true);
+    expect(c.definition.length).toBeGreaterThan(0);
   }
 });
 

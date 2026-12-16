@@ -260,24 +260,7 @@ export const NODE_MAP: ReadonlyMap<NodeId, SyllabusNode> = new Map(
   SYLLABUS_NODES.map((n) => [n.id, n]),
 );
 
-export type SetterName =
-  | "Araucaria"
-  | "Paul"
-  | "Rufus"
-  | "Picaroon"
-  | "Nutmeg"
-  | "Tramp"
-  | "Philistine"
-  | "Boatman"
-  | "Vlad"
-  | "Vulcan"
-  | "Pasquale"
-  | "Brummie"
-  | "Qaos"
-  | "Puck"
-  | "Everyman"
-  | "Carpathian"
-  | "Brendan";
+export type SetterName = string;
 
 export interface SetterProfile {
   name: SetterName;
@@ -459,8 +442,12 @@ export interface CuratedClue {
   surfaceJoy: string;
   /** Human-readable step-by-step summary generated/aligned with the verified parse AST. */
   explanation: string;
-  /** Mechanically verified Ximenean parse AST. */
-  parse: WordplayOp;
+  /** Mechanically verified Ximenean parse AST (present on full-AST gold clues). */
+  parse?: WordplayOp;
+  /** Pre-formatted parse equation (for compact 10k corpus rows). */
+  parseEquation?: string;
+  /** True when letter operations were mechanically proven to equal answer. */
+  proven?: boolean;
 }
 
 export interface CorpusFile {
@@ -468,4 +455,57 @@ export interface CorpusFile {
   generatedAt: string;
   syllabusSource: string;
   clues: CuratedClue[];
+}
+
+export type CompactRow = [
+  string, // 0: id
+  string, // 1: clue
+  string, // 2: answer
+  string, // 3: definition
+  number, // 4: defPosIdx
+  number, // 5: nodeIdx
+  1 | 2 | 3, // 6: difficulty
+  number, // 7: setterIdx
+  string, // 8: puzzleName
+  string, // 9: clueNumber
+  string, // 10: date
+  string, // 11: guardianUrl
+  string, // 12: parseEquation
+  string, // 13: explanation
+  0 | 1, // 14: provenFlag
+];
+
+export interface CompactCorpusFile {
+  version: string;
+  generatedAt: string;
+  nodes: NodeId[];
+  defPositions: Array<CuratedClue["defPosition"]>;
+  setters: string[];
+  rows: CompactRow[];
+}
+
+export function decodeCompactCorpus(compact: CompactCorpusFile): CuratedClue[] {
+  const out: CuratedClue[] = new Array(compact.rows.length);
+  for (let i = 0; i < compact.rows.length; i++) {
+    const r = compact.rows[i]!;
+    out[i] = {
+      id: r[0],
+      clue: r[1],
+      answer: r[2],
+      definition: r[3],
+      defPosition: compact.defPositions[r[4]] ?? "start",
+      node: compact.nodes[r[5]] ?? "charade",
+      difficulty: r[6],
+      setter: compact.setters[r[7]] ?? "Guardian",
+      puzzleName: r[8],
+      clueNumber: r[9],
+      date: r[10],
+      guardianUrl: r[11],
+      parseEquation: r[12],
+      explanation: r[13],
+      surfaceJoy: `Read ${compact.setters[r[7]] ?? "the setter"}’s surface first, then strip it back to wordplay.`,
+      proven: r[14] === 1,
+    };
+  }
+  return out;
 }
