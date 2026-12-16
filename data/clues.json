@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "generatedAt": "2026-12-16",
   "syllabusSource": "https://www.theguardian.com/crosswords/crossword-blog/2024/oct/21/how-to-solve-cryptic-crosswords-the-ultimate-beginners-guide",
   "clues": [
@@ -2132,6 +2132,2971 @@
             "op": "literal",
             "text": "ERROR",
             "gloss": "boob (blunder)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "araucaria-mongrel-28a",
+      "clue": "Cross among religious houses (7)",
+      "answer": "MONGREL",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 26,427",
+      "clueNumber": "28a",
+      "date": "2014-11-26",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/26427",
+      "definition": "Cross",
+      "defPosition": "start",
+      "node": "hidden",
+      "difficulty": 2,
+      "surfaceJoy": "Four words from Araucaria — 'houses' silently means 'contains'.",
+      "explanation": "Hidden ('houses') in 'aMONG RELigious' → MONGREL ('Cross').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "among religious",
+        "result": "MONGREL",
+        "indicator": "houses"
+      }
+    },
+    {
+      "id": "puck-dean-17a",
+      "clue": "Academic official content to provide answers (4)",
+      "answer": "DEAN",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,431",
+      "clueNumber": "17a",
+      "date": "2021-04-28",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28431",
+      "definition": "Academic official",
+      "defPosition": "start",
+      "node": "hidden",
+      "difficulty": 2,
+      "surfaceJoy": "Reads like an office bio; 'content' signals letters inside.",
+      "explanation": "Hidden ('content') in 'proviDE ANswers' → DEAN ('Academic official').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "provide answers",
+        "result": "DEAN",
+        "indicator": "content"
+      }
+    },
+    {
+      "id": "puck-info-22a",
+      "clue": "Some Penguin 'Football Facts' (4)",
+      "answer": "INFO",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,431",
+      "clueNumber": "22a",
+      "date": "2021-04-28",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28431",
+      "definition": "Facts",
+      "defPosition": "end",
+      "node": "hidden",
+      "difficulty": 1,
+      "surfaceJoy": "Four words, playful sports book surface.",
+      "explanation": "Hidden ('Some') in 'PenguIN FOotball' → INFO ('Facts').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "Penguin 'Football'",
+        "result": "INFO",
+        "indicator": "Some"
+      }
+    },
+    {
+      "id": "puck-west-11d",
+      "clue": "Point of view established (4)",
+      "answer": "WEST",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,790",
+      "clueNumber": "11d",
+      "date": "2022-06-22",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28790",
+      "definition": "Point",
+      "defPosition": "start",
+      "node": "hidden",
+      "difficulty": 2,
+      "surfaceJoy": "Compass point tucked across 'view established'.",
+      "explanation": "Hidden ('of') in 'vieW ESTablished' → WEST ('Point').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "view established",
+        "result": "WEST",
+        "indicator": "of"
+      }
+    },
+    {
+      "id": "nutmeg-greta-12a",
+      "clue": "Climate activist's share of meagre takings (5)",
+      "answer": "GRETA",
+      "setter": "Nutmeg",
+      "puzzleName": "Cryptic crossword No 28,927",
+      "clueNumber": "12a",
+      "date": "2022-11-29",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28927",
+      "definition": "Climate activist's",
+      "defPosition": "start",
+      "node": "hidden",
+      "difficulty": 1,
+      "surfaceJoy": "Crisp modern Nutmeg surface.",
+      "explanation": "Hidden ('share of') in 'meaGRE TAkings' → GRETA ('Climate activist').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "meagre takings",
+        "result": "GRETA",
+        "indicator": "share of"
+      }
+    },
+    {
+      "id": "nutmeg-pesto-26a",
+      "clue": "Sauce recipes, tomato included (5)",
+      "answer": "PESTO",
+      "setter": "Nutmeg",
+      "puzzleName": "Cryptic crossword No 28,938",
+      "clueNumber": "26a",
+      "date": "2022-12-12",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28938",
+      "definition": "Sauce",
+      "defPosition": "start",
+      "node": "hidden",
+      "difficulty": 1,
+      "surfaceJoy": "Italian kitchen misdirection — tomato conceals basil sauce.",
+      "explanation": "Hidden ('included') in 'reciPES TOmato' → PESTO ('Sauce').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "recipes, tomato",
+        "result": "PESTO",
+        "indicator": "included"
+      }
+    },
+    {
+      "id": "boatman-apnea-11a",
+      "clue": "Not breathing, leap, neatly catching this (5)",
+      "answer": "APNEA",
+      "setter": "Boatman",
+      "puzzleName": "Cryptic crossword No 29,844",
+      "clueNumber": "11a",
+      "date": "2025-11-05",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29844",
+      "definition": "Not breathing",
+      "defPosition": "start",
+      "node": "hidden",
+      "difficulty": 2,
+      "surfaceJoy": "Medical term tucked smoothly inside an acrobatic surface.",
+      "explanation": "Hidden ('catching') in 'leAP NEAtly' → APNEA ('Not breathing').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "leap, neatly",
+        "result": "APNEA",
+        "indicator": "catching"
+      }
+    },
+    {
+      "id": "philistine-theatre-1d",
+      "clue": "From Goethe, a tremendous play enacted here (7)",
+      "answer": "THEATRE",
+      "setter": "Philistine",
+      "puzzleName": "Cryptic crossword No 30,004",
+      "clueNumber": "1d",
+      "date": "2026-05-12",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30004",
+      "definition": "play enacted here",
+      "defPosition": "end",
+      "node": "hidden",
+      "difficulty": 2,
+      "surfaceJoy": "Goethe literally holds the stage.",
+      "explanation": "Hidden ('From') in 'GoeTHE A TREmendous' → THEATRE.",
+      "parse": {
+        "op": "hidden",
+        "fodder": "Goethe, a tremendous",
+        "result": "THEATRE",
+        "indicator": "From"
+      }
+    },
+    {
+      "id": "carpathian-taste-11a",
+      "clue": "Sample bit of pasta stealthily (5)",
+      "answer": "TASTE",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,075",
+      "clueNumber": "11a",
+      "date": "2026-08-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30075",
+      "definition": "Sample",
+      "defPosition": "start",
+      "node": "hidden",
+      "difficulty": 1,
+      "surfaceJoy": "Sneaking a forkful of pasta.",
+      "explanation": "Hidden ('bit of') in 'pasTA STEalthily' → TASTE ('Sample').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "pasta stealthily",
+        "result": "TASTE",
+        "indicator": "bit of"
+      }
+    },
+    {
+      "id": "brummie-lycra-3d",
+      "clue": "Early craft houses (synthetic material) (5)",
+      "answer": "LYCRA",
+      "setter": "Brummie",
+      "puzzleName": "Cryptic crossword No 30,130",
+      "clueNumber": "3d",
+      "date": "2026-10-06",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30130",
+      "definition": "synthetic material",
+      "defPosition": "end",
+      "node": "hidden",
+      "difficulty": 1,
+      "surfaceJoy": "'Houses' is a verb here, not a noun.",
+      "explanation": "Hidden ('houses') in 'earLY CRAft' → LYCRA ('synthetic material').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "Early craft",
+        "result": "LYCRA",
+        "indicator": "houses"
+      }
+    },
+    {
+      "id": "araucaria-worsted-9a",
+      "clue": "Material beat (7)",
+      "answer": "WORSTED",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 24,003",
+      "clueNumber": "9a",
+      "date": "2007-02-21",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/24003",
+      "definition": "Material / beat",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 2,
+      "surfaceJoy": "Two words of pure Araucaria economy.",
+      "explanation": "Two meanings: woollen cloth ('Material') and defeated ('beat') → WORSTED.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Material",
+        "def2": "beat",
+        "result": "WORSTED"
+      }
+    },
+    {
+      "id": "araucaria-well-24d",
+      "clue": "Healthy source of water (4)",
+      "answer": "WELL",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 26,427",
+      "clueNumber": "24d",
+      "date": "2014-11-26",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/26427",
+      "definition": "Healthy / source of water",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 1,
+      "surfaceJoy": "Clean, sunny four-word double definition.",
+      "explanation": "Two meanings: 'Healthy' and 'source of water' → WELL.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Healthy",
+        "def2": "source of water",
+        "result": "WELL"
+      }
+    },
+    {
+      "id": "rufus-char-23d",
+      "clue": "Overcook fish (4)",
+      "answer": "CHAR",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "23d",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "Overcook / fish",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 1,
+      "surfaceJoy": "Two words, kitchen-table simplicity.",
+      "explanation": "Two meanings: 'Overcook' (scorch) and 'fish' (Arctic char) → CHAR.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Overcook",
+        "def2": "fish",
+        "result": "CHAR"
+      }
+    },
+    {
+      "id": "rufus-fall-8d",
+      "clue": "Autumn trip over (4)",
+      "answer": "FALL",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "8d",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "Autumn / trip over",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 1,
+      "surfaceJoy": "Three words, seasonal and brisk.",
+      "explanation": "Two meanings: 'Autumn' (US fall) and 'trip over' → FALL.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Autumn",
+        "def2": "trip over",
+        "result": "FALL"
+      }
+    },
+    {
+      "id": "rufus-gibbon-1d",
+      "clue": "Ape a historian (6)",
+      "answer": "GIBBON",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,365",
+      "clueNumber": "1d",
+      "date": "2017-11-27",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27365",
+      "definition": "Ape / a historian",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 1,
+      "surfaceJoy": "Edward Gibbon shares his name with a primate.",
+      "explanation": "Two meanings: 'Ape' and 'a historian' (Edward Gibbon) → GIBBON.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Ape",
+        "def2": "a historian",
+        "result": "GIBBON"
+      }
+    },
+    {
+      "id": "rufus-signal-10a",
+      "clue": "Remarkable way to communicate (6)",
+      "answer": "SIGNAL",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,365",
+      "clueNumber": "10a",
+      "date": "2017-11-27",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27365",
+      "definition": "Remarkable / way to communicate",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 2,
+      "surfaceJoy": "'Signal' as an adjective means notable or remarkable.",
+      "explanation": "Two meanings: 'Remarkable' and 'way to communicate' → SIGNAL.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Remarkable",
+        "def2": "way to communicate",
+        "result": "SIGNAL"
+      }
+    },
+    {
+      "id": "rufus-caution-11a",
+      "clue": "Warn one that's amusing (7)",
+      "answer": "CAUTION",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "11a",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "Warn / one that's amusing",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 2,
+      "surfaceJoy": "Old-fashioned British idiom: 'what a caution!'",
+      "explanation": "Two meanings: 'Warn' and 'one that's amusing' (a character/caution) → CAUTION.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Warn",
+        "def2": "one that's amusing",
+        "result": "CAUTION"
+      }
+    },
+    {
+      "id": "carpathian-irons-26a",
+      "clue": "Smooths out chains (5)",
+      "answer": "IRONS",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,075",
+      "clueNumber": "26a",
+      "date": "2026-08-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30075",
+      "definition": "Smooths out / chains",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 1,
+      "surfaceJoy": "Three words, laundry meets dungeon.",
+      "explanation": "Two meanings: 'Smooths out' (presses) and 'chains' (shackles) → IRONS.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Smooths out",
+        "def2": "chains",
+        "result": "IRONS"
+      }
+    },
+    {
+      "id": "nutmeg-sign-13a",
+      "clue": "Initial clue (4)",
+      "answer": "SIGN",
+      "setter": "Nutmeg",
+      "puzzleName": "Cryptic crossword No 28,927",
+      "clueNumber": "13a",
+      "date": "2022-11-29",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28927",
+      "definition": "Initial / clue",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 2,
+      "surfaceJoy": "Two words! 'Initial' is the verb 'to sign'.",
+      "explanation": "Two meanings: 'Initial' (sign) and 'clue' (sign) → SIGN.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Initial",
+        "def2": "clue",
+        "result": "SIGN"
+      }
+    },
+    {
+      "id": "vlad-railing-7d",
+      "clue": "Complaining in bar (7)",
+      "answer": "RAILING",
+      "setter": "Vlad",
+      "puzzleName": "Cryptic crossword No 30,061",
+      "clueNumber": "7d",
+      "date": "2026-07-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30061",
+      "definition": "Complaining / bar",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 2,
+      "surfaceJoy": "Three words of pub-sounding Vlad misdirection.",
+      "explanation": "Two meanings: 'Complaining' (railing against) and 'bar' (fence rail) → RAILING.",
+      "parse": {
+        "op": "double_def",
+        "def1": "Complaining",
+        "def2": "bar",
+        "result": "RAILING"
+      }
+    },
+    {
+      "id": "vulcan-blur-15a",
+      "clue": "An indistinct band? (4)",
+      "answer": "BLUR",
+      "setter": "Vulcan",
+      "puzzleName": "Cryptic crossword No 30,141",
+      "clueNumber": "15a",
+      "date": "2026-10-19",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30141",
+      "definition": "indistinct / band?",
+      "defPosition": "both",
+      "node": "double-def",
+      "difficulty": 1,
+      "surfaceJoy": "Britpop double definition from Monday Vulcan.",
+      "explanation": "Two meanings: something 'indistinct' and the British 'band' Blur → BLUR.",
+      "parse": {
+        "op": "double_def",
+        "def1": "indistinct",
+        "def2": "band?",
+        "result": "BLUR"
+      }
+    },
+    {
+      "id": "puck-avoids-5d",
+      "clue": "Originally all versions of it described sitting ducks (6)",
+      "answer": "AVOIDS",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,431",
+      "clueNumber": "5d",
+      "date": "2021-04-28",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28431",
+      "definition": "ducks",
+      "defPosition": "end",
+      "node": "acrostic",
+      "difficulty": 2,
+      "surfaceJoy": "'Sitting ducks' disguises the verb 'ducks' (dodges).",
+      "explanation": "First letters ('Originally') of All Versions Of It Described Sitting → AVOIDS ('ducks').",
+      "parse": {
+        "op": "acrostic",
+        "words": [
+          "all",
+          "versions",
+          "of",
+          "it",
+          "described",
+          "sitting"
+        ],
+        "result": "AVOIDS",
+        "indicator": "Originally"
+      }
+    },
+    {
+      "id": "picaroon-swap-15a",
+      "clue": "Substitute heads in super winner above Pickford (4)",
+      "answer": "SWAP",
+      "setter": "Picaroon",
+      "puzzleName": "Cryptic crossword No 29,594",
+      "clueNumber": "15a",
+      "date": "2025-01-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29594",
+      "definition": "Substitute",
+      "defPosition": "start",
+      "node": "acrostic",
+      "difficulty": 2,
+      "surfaceJoy": "Football headline hiding four clean initials.",
+      "explanation": "First letters ('heads') of Super Winner Above Pickford → SWAP ('Substitute').",
+      "parse": {
+        "op": "acrostic",
+        "words": [
+          "super",
+          "winner",
+          "above",
+          "Pickford"
+        ],
+        "result": "SWAP",
+        "indicator": "heads"
+      }
+    },
+    {
+      "id": "boatman-burton-24a",
+      "clue": "Architect starts to build urban retreat to observe nature (6)",
+      "answer": "BURTON",
+      "setter": "Boatman",
+      "puzzleName": "Cryptic crossword No 29,714",
+      "clueNumber": "24a",
+      "date": "2025-06-06",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29714",
+      "definition": "Architect",
+      "defPosition": "start",
+      "node": "acrostic",
+      "difficulty": 2,
+      "surfaceJoy": "Decimus Burton hidden across an architectural sentence.",
+      "explanation": "First letters ('starts to') of Build Urban Retreat To Observe Nature → BURTON ('Architect').",
+      "parse": {
+        "op": "acrostic",
+        "words": [
+          "build",
+          "urban",
+          "retreat",
+          "to",
+          "observe",
+          "nature"
+        ],
+        "result": "BURTON",
+        "indicator": "starts to"
+      }
+    },
+    {
+      "id": "boatman-podia-10a",
+      "clue": "Raised supports for lids of pans on display in armoire (5)",
+      "answer": "PODIA",
+      "setter": "Boatman",
+      "puzzleName": "Cryptic crossword No 29,844",
+      "clueNumber": "10a",
+      "date": "2025-11-05",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29844",
+      "definition": "Raised supports",
+      "defPosition": "start",
+      "node": "acrostic",
+      "difficulty": 2,
+      "surfaceJoy": "'Lids of' is Boatman's playful kitchen phrase for first letters.",
+      "explanation": "First letters ('lids of') of Pans On Display In Armoire → PODIA ('Raised supports').",
+      "parse": {
+        "op": "acrostic",
+        "words": [
+          "pans",
+          "on",
+          "display",
+          "in",
+          "armoire"
+        ],
+        "result": "PODIA",
+        "indicator": "lids of"
+      }
+    },
+    {
+      "id": "vulcan-saudi-6d",
+      "clue": "Middle Easterner first to suffer actual unpleasantness dating Iraqi (5)",
+      "answer": "SAUDI",
+      "setter": "Vulcan",
+      "puzzleName": "Cryptic crossword No 30,141",
+      "clueNumber": "6d",
+      "date": "2026-10-19",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30141",
+      "definition": "Middle Easterner",
+      "defPosition": "start",
+      "node": "acrostic",
+      "difficulty": 2,
+      "surfaceJoy": "Crisp five-word acrostic from Monday Vulcan.",
+      "explanation": "First letters ('first') of Suffer Actual Unpleasantness Dating Iraqi → SAUDI.",
+      "parse": {
+        "op": "acrostic",
+        "words": [
+          "suffer",
+          "actual",
+          "unpleasantness",
+          "dating",
+          "Iraqi"
+        ],
+        "result": "SAUDI",
+        "indicator": "first"
+      }
+    },
+    {
+      "id": "vulcan-lacuna-15a",
+      "clue": "Starts to lose all confidence, unusually not appreciating gap in text (6)",
+      "answer": "LACUNA",
+      "setter": "Vulcan",
+      "puzzleName": "Cryptic crossword No 30,165",
+      "clueNumber": "15a",
+      "date": "2026-11-16",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30165",
+      "definition": "gap in text",
+      "defPosition": "end",
+      "node": "acrostic",
+      "difficulty": 2,
+      "surfaceJoy": "Six clean initials spelling a literary word.",
+      "explanation": "First letters ('Starts to') of Lose All Confidence Unusually Not Appreciating → LACUNA.",
+      "parse": {
+        "op": "acrostic",
+        "words": [
+          "lose",
+          "all",
+          "confidence",
+          "unusually",
+          "not",
+          "appreciating"
+        ],
+        "result": "LACUNA",
+        "indicator": "Starts to"
+      }
+    },
+    {
+      "id": "everyman-peru-21d",
+      "clue": "Foremost of peaks enveloping River Ucayali – here! (4)",
+      "answer": "PERU",
+      "setter": "Everyman",
+      "puzzleName": "Everyman crossword No 4,091",
+      "clueNumber": "21d",
+      "date": "2025-03-16",
+      "guardianUrl": "https://www.theguardian.com/crosswords/everyman/4091",
+      "definition": "here!",
+      "defPosition": "end",
+      "node": "acrostic",
+      "difficulty": 2,
+      "surfaceJoy": "An &lit geographic acrostic — the River Ucayali really flows in Peru!",
+      "explanation": "First letters ('Foremost of') of Peaks Enveloping River Ucayali → PERU.",
+      "parse": {
+        "op": "acrostic",
+        "words": [
+          "peaks",
+          "enveloping",
+          "River",
+          "Ucayali"
+        ],
+        "result": "PERU",
+        "indicator": "Foremost of"
+      }
+    },
+    {
+      "id": "picaroon-note-3d",
+      "clue": "Brief message in bottle, regularly (4)",
+      "answer": "NOTE",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "3d",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "Brief message",
+      "defPosition": "start",
+      "node": "alternation",
+      "difficulty": 1,
+      "surfaceJoy": "Message in a bottle, literally hiding every second letter.",
+      "explanation": "Even letters ('regularly') of 'iN bOtTlE' → NOTE ('Brief message').",
+      "parse": {
+        "op": "alternation",
+        "fodder": "in bottle",
+        "parity": "even",
+        "result": "NOTE",
+        "indicator": "regularly"
+      }
+    },
+    {
+      "id": "carpathian-onto-23d",
+      "clue": "Aware of cognition being periodically deficient (4)",
+      "answer": "ONTO",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,159",
+      "clueNumber": "23d",
+      "date": "2026-11-09",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30159",
+      "definition": "Aware of",
+      "defPosition": "start",
+      "node": "alternation",
+      "difficulty": 2,
+      "surfaceJoy": "'Periodically deficient' strips out the odd letters of 'cognition'.",
+      "explanation": "Even letters ('periodically') of 'cOgNiTiOn' → ONTO ('Aware of').",
+      "parse": {
+        "op": "alternation",
+        "fodder": "cognition",
+        "parity": "even",
+        "result": "ONTO",
+        "indicator": "periodically"
+      }
+    },
+    {
+      "id": "carpathian-endue-16a",
+      "clue": "Invest in object tuned regularly (5)",
+      "answer": "ENDUE",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,159",
+      "clueNumber": "16a",
+      "date": "2026-11-09",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30159",
+      "definition": "Invest in",
+      "defPosition": "start",
+      "node": "alternation",
+      "difficulty": 2,
+      "surfaceJoy": "Short charade + alternate letters of 'tuned'.",
+      "explanation": "END ('object') + even letters ('regularly') of 'tUnEd' (UE) → ENDUE ('Invest in').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "END",
+            "gloss": "object"
+          },
+          {
+            "op": "alternation",
+            "fodder": "tuned",
+            "parity": "even",
+            "result": "UE",
+            "indicator": "regularly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "carpathian-eventual-20a",
+      "clue": "Oddly unable to follow competition final (8)",
+      "answer": "EVENTUAL",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,171",
+      "clueNumber": "20a",
+      "date": "2026-11-23",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30171",
+      "definition": "final",
+      "defPosition": "end",
+      "node": "alternation",
+      "difficulty": 2,
+      "surfaceJoy": "Odd letters of 'unable' follow 'event'.",
+      "explanation": "EVENT ('competition') + odd letters ('Oddly') of 'UnAbLe' (UAL) → EVENTUAL ('final').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "EVENT",
+            "gloss": "competition"
+          },
+          {
+            "op": "alternation",
+            "fodder": "unable",
+            "parity": "odd",
+            "result": "UAL",
+            "indicator": "Oddly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "picaroon-economists-1a",
+      "clue": "One sitcom’s funny for financial experts (10)",
+      "answer": "ECONOMISTS",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "1a",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "financial experts",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Quick Cryptic gem: count 3 + 7 = 10 letters in 'One sitcom’s'.",
+      "explanation": "Anagram ('funny') of ONE SITCOMS → ECONOMISTS ('financial experts').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "One sitcom's",
+        "result": "ECONOMISTS",
+        "indicator": "funny"
+      }
+    },
+    {
+      "id": "picaroon-mahler-4d",
+      "clue": "Composer from Harlem, strangely (6)",
+      "answer": "MAHLER",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "4d",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "Composer",
+      "defPosition": "start",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Six letters, jazz-age New York meets Viennese symphony.",
+      "explanation": "Anagram ('strangely') of HARLEM → MAHLER ('Composer').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Harlem",
+        "result": "MAHLER",
+        "indicator": "strangely"
+      }
+    },
+    {
+      "id": "picaroon-steinbeck-6d",
+      "clue": "American novelist bites neck foolishly (9)",
+      "answer": "STEINBECK",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "6d",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "American novelist",
+      "defPosition": "start",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Vampire-like surface hiding the author of The Grapes of Wrath.",
+      "explanation": "Anagram ('foolishly') of BITES NECK → STEINBECK ('American novelist').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "bites neck",
+        "result": "STEINBECK",
+        "indicator": "foolishly"
+      }
+    },
+    {
+      "id": "picaroon-outlier-11d",
+      "clue": "Piece of data that’s very different to rule I amended (7)",
+      "answer": "OUTLIER",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "11d",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "Piece of data that’s very different",
+      "defPosition": "start",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Statistician's favourite anagram: 'to rule I'.",
+      "explanation": "Anagram ('amended') of TO RULE I → OUTLIER.",
+      "parse": {
+        "op": "anagram",
+        "fodder": "to rule I",
+        "result": "OUTLIER",
+        "indicator": "amended"
+      }
+    },
+    {
+      "id": "araucaria-aintree-21a",
+      "clue": "Playing tie near course (7)",
+      "answer": "AINTREE",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 24,003",
+      "clueNumber": "21a",
+      "date": "2007-02-21",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/24003",
+      "definition": "course",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 2,
+      "surfaceJoy": "Four words! Horse-racing course hidden in 'tie near'.",
+      "explanation": "Anagram ('Playing') of TIE NEAR → AINTREE (racecourse).",
+      "parse": {
+        "op": "anagram",
+        "fodder": "tie near",
+        "result": "AINTREE",
+        "indicator": "Playing"
+      }
+    },
+    {
+      "id": "araucaria-oatmeal-6d",
+      "clue": "Surprised at a mole having to do porridge (7)",
+      "answer": "OATMEAL",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 24,003",
+      "clueNumber": "6d",
+      "date": "2007-02-21",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/24003",
+      "definition": "porridge",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 2,
+      "surfaceJoy": "Spy-novel pun: 'do porridge' is British slang for serving prison time.",
+      "explanation": "Anagram ('Surprised') of AT A MOLE → OATMEAL ('porridge').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "at a mole",
+        "result": "OATMEAL",
+        "indicator": "Surprised"
+      }
+    },
+    {
+      "id": "rufus-endive-3d",
+      "clue": "Oddly veined salad plant (6)",
+      "answer": "ENDIVE",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "3d",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "salad plant",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Botanical four-word anagram from Rufus.",
+      "explanation": "Anagram ('Oddly') of VEINED → ENDIVE ('salad plant').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "veined",
+        "result": "ENDIVE",
+        "indicator": "Oddly"
+      }
+    },
+    {
+      "id": "rufus-gardenia-6d",
+      "clue": "Plant in Grade A condition (8)",
+      "answer": "GARDENIA",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "6d",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "Plant",
+      "defPosition": "start",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "'Condition' is a smooth anagram indicator for 'in Grade A'.",
+      "explanation": "Anagram ('condition') of IN GRADE A → GARDENIA ('Plant').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "in Grade A",
+        "result": "GARDENIA",
+        "indicator": "condition"
+      }
+    },
+    {
+      "id": "rufus-things-24a",
+      "clue": "Objects to nights being disturbed (6)",
+      "answer": "THINGS",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,365",
+      "clueNumber": "24a",
+      "date": "2017-11-27",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27365",
+      "definition": "Objects",
+      "defPosition": "start",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Watch 'Objects' acting as a noun, not a verb!",
+      "explanation": "Anagram ('disturbed') of NIGHTS → THINGS ('Objects').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "nights",
+        "result": "THINGS",
+        "indicator": "disturbed"
+      }
+    },
+    {
+      "id": "rufus-night-22d",
+      "clue": "Strange thing, but it's time for bed (5)",
+      "answer": "NIGHT",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,365",
+      "clueNumber": "22d",
+      "date": "2017-11-27",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27365",
+      "definition": "time for bed",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Rufus's charming twin to THINGS.",
+      "explanation": "Anagram ('Strange') of THING → NIGHT ('time for bed').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "thing",
+        "result": "NIGHT",
+        "indicator": "Strange"
+      }
+    },
+    {
+      "id": "rufus-tadpole-28a",
+      "clue": "Young creature to plead insanity (7)",
+      "answer": "TADPOLE",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,371",
+      "clueNumber": "28a",
+      "date": "2017-12-04",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27371",
+      "definition": "Young creature",
+      "defPosition": "start",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Courtroom drama hiding a pond baby.",
+      "explanation": "Anagram ('insanity') of TO PLEAD → TADPOLE ('Young creature').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "to plead",
+        "result": "TADPOLE",
+        "indicator": "insanity"
+      }
+    },
+    {
+      "id": "boatman-angostura-13d",
+      "clue": "Argonauts’ wrecked bark (9)",
+      "answer": "ANGOSTURA",
+      "setter": "Boatman",
+      "puzzleName": "Cryptic crossword No 29,714",
+      "clueNumber": "13d",
+      "date": "2025-06-06",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29714",
+      "definition": "bark",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 2,
+      "surfaceJoy": "Three words! Jason's sailors shipwrecked into cocktail bitters.",
+      "explanation": "Anagram ('wrecked') of ARGONAUTS → ANGOSTURA ('bark').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Argonauts",
+        "result": "ANGOSTURA",
+        "indicator": "wrecked"
+      }
+    },
+    {
+      "id": "boatman-nougats-2d",
+      "clue": "Sweets? Give mixed nuts a go (7)",
+      "answer": "NOUGATS",
+      "setter": "Boatman",
+      "puzzleName": "Cryptic crossword No 29,714",
+      "clueNumber": "2d",
+      "date": "2025-06-06",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29714",
+      "definition": "Sweets?",
+      "defPosition": "start",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Confectionery anagram in six words.",
+      "explanation": "Anagram ('mixed') of NUTS A GO → NOUGATS ('Sweets').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "nuts a go",
+        "result": "NOUGATS",
+        "indicator": "mixed"
+      }
+    },
+    {
+      "id": "brendan-labradoodle-18a",
+      "clue": "Awfully adorable old pet (11)",
+      "answer": "LABRADOODLE",
+      "setter": "Brendan",
+      "puzzleName": "Cryptic crossword No 30,071",
+      "clueNumber": "18a",
+      "date": "2026-07-29",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30071",
+      "definition": "pet",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Four-word joy: 'adorable old' really is an anagram of LABRADOODLE!",
+      "explanation": "Anagram ('Awfully') of ADORABLE OLD → LABRADOODLE ('pet').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "adorable old",
+        "result": "LABRADOODLE",
+        "indicator": "Awfully"
+      }
+    },
+    {
+      "id": "carpathian-succulent-9a",
+      "clue": "Uncle cuts up plant (9)",
+      "answer": "SUCCULENT",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,075",
+      "clueNumber": "9a",
+      "date": "2026-08-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30075",
+      "definition": "plant",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Four words — 'up' turns UNCLE CUTS into a houseplant.",
+      "explanation": "Anagram ('up') of UNCLE CUTS → SUCCULENT ('plant').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Uncle cuts",
+        "result": "SUCCULENT",
+        "indicator": "up"
+      }
+    },
+    {
+      "id": "everyman-exfoliates-9a",
+      "clue": "Fixes ale to order and gets out of one’s skin (10)",
+      "answer": "EXFOLIATES",
+      "setter": "Everyman",
+      "puzzleName": "Everyman crossword No 4,091",
+      "clueNumber": "9a",
+      "date": "2025-03-16",
+      "guardianUrl": "https://www.theguardian.com/crosswords/everyman/4091",
+      "definition": "gets out of one’s skin",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 2,
+      "surfaceJoy": "A bartender's skincare routine.",
+      "explanation": "Anagram ('to order') of FIXES ALE TO → EXFOLIATES.",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Fixes ale to",
+        "result": "EXFOLIATES",
+        "indicator": "to order"
+      }
+    },
+    {
+      "id": "nutmeg-limoges-10a",
+      "clue": "Go miles abroad for source of fine porcelain (7)",
+      "answer": "LIMOGES",
+      "setter": "Nutmeg",
+      "puzzleName": "Cryptic crossword No 28,927",
+      "clueNumber": "10a",
+      "date": "2022-11-29",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28927",
+      "definition": "source of fine porcelain",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 2,
+      "surfaceJoy": "Travel-brochure surface hiding French china.",
+      "explanation": "Anagram ('abroad') of GO MILES → LIMOGES ('source of fine porcelain').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Go miles",
+        "result": "LIMOGES",
+        "indicator": "abroad"
+      }
+    },
+    {
+      "id": "tramp-culminates-16a",
+      "clue": "Destroying climate, sun reaches highest point (10)",
+      "answer": "CULMINATES",
+      "setter": "Tramp",
+      "puzzleName": "Cryptic crossword No 30,066",
+      "clueNumber": "16a",
+      "date": "2026-07-23",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30066",
+      "definition": "reaches highest point",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 2,
+      "surfaceJoy": "Dramatic weather surface hiding a 10-letter anagram.",
+      "explanation": "Anagram ('Destroying') of CLIMATE SUN → CULMINATES.",
+      "parse": {
+        "op": "anagram",
+        "fodder": "climate, sun",
+        "result": "CULMINATES",
+        "indicator": "Destroying"
+      }
+    },
+    {
+      "id": "vulcan-saltire-22a",
+      "clue": "Realist waving flag (7)",
+      "answer": "SALTIRE",
+      "setter": "Vulcan",
+      "puzzleName": "Cryptic crossword No 30,141",
+      "clueNumber": "22a",
+      "date": "2026-10-19",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30141",
+      "definition": "flag",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 1,
+      "surfaceJoy": "Three words! 'Waving' is a fitting anagram indicator for Scotland's flag.",
+      "explanation": "Anagram ('waving') of REALIST → SALTIRE ('flag').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Realist",
+        "result": "SALTIRE",
+        "indicator": "waving"
+      }
+    },
+    {
+      "id": "pasquale-outwears-19d",
+      "clue": "Our waste recycled ‘goes on beyond’ in material terms? (8)",
+      "answer": "OUTWEARS",
+      "setter": "Pasquale",
+      "puzzleName": "Cryptic crossword No 30,133",
+      "clueNumber": "19d",
+      "date": "2026-10-09",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30133",
+      "definition": "goes on beyond",
+      "defPosition": "end",
+      "node": "anagram",
+      "difficulty": 2,
+      "surfaceJoy": "Eco-friendly surface from Pasquale.",
+      "explanation": "Anagram ('recycled') of OUR WASTE → OUTWEARS ('goes on beyond').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Our waste",
+        "result": "OUTWEARS",
+        "indicator": "recycled"
+      }
+    },
+    {
+      "id": "araucaria-millibar-16d",
+      "clue": "Tender a bill immediately, upholding a little pressure (8)",
+      "answer": "MILLIBAR",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 26,427",
+      "clueNumber": "16d",
+      "date": "2014-11-26",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/26427",
+      "definition": "a little pressure",
+      "defPosition": "end",
+      "node": "reversal",
+      "difficulty": 2,
+      "surfaceJoy": "Eight letters hidden backwards going up a Down clue!",
+      "explanation": "Hidden reversed ('upholding') in 'tendeR A BILL IMmediately' → MILLIBAR.",
+      "parse": {
+        "op": "hidden",
+        "fodder": "Tender a bill immediately",
+        "result": "MILLIBAR",
+        "indicator": "upholding",
+        "reversed": true
+      }
+    },
+    {
+      "id": "rufus-arena-10a",
+      "clue": "Scene of combat in an era that was backward (5)",
+      "answer": "ARENA",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "10a",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "Scene of combat",
+      "defPosition": "start",
+      "node": "reversal",
+      "difficulty": 1,
+      "surfaceJoy": "Rufus hides an arena backwards in plain sight.",
+      "explanation": "Hidden reversed ('backward') in 'in AN ERA' → ARENA ('Scene of combat').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "in an era",
+        "result": "ARENA",
+        "indicator": "backward",
+        "reversed": true
+      }
+    },
+    {
+      "id": "puck-civil-20a",
+      "clue": "Retiring Bengali vicar's well-mannered (5)",
+      "answer": "CIVIL",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,431",
+      "clueNumber": "20a",
+      "date": "2021-04-28",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28431",
+      "definition": "well-mannered",
+      "defPosition": "end",
+      "node": "reversal",
+      "difficulty": 2,
+      "surfaceJoy": "'Retiring' means reading backwards across the word seam.",
+      "explanation": "Hidden reversed ('Retiring') in 'BengaLI VICar's' → CIVIL ('well-mannered').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "Bengali vicar's",
+        "result": "CIVIL",
+        "indicator": "Retiring",
+        "reversed": true
+      }
+    },
+    {
+      "id": "picaroon-feuds-5d",
+      "clue": "Some workers, due for rises, creating conflicts (5)",
+      "answer": "FEUDS",
+      "setter": "Picaroon",
+      "puzzleName": "Cryptic crossword No 29,605",
+      "clueNumber": "5d",
+      "date": "2025-01-30",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29605",
+      "definition": "conflicts",
+      "defPosition": "end",
+      "node": "reversal",
+      "difficulty": 2,
+      "surfaceJoy": "Labour-dispute surface hiding a backwards substring in a Down clue.",
+      "explanation": "Hidden reversed ('Some … rises') in 'workerS DUE For' → FEUDS ('conflicts').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "workers, due for",
+        "result": "FEUDS",
+        "indicator": "rises",
+        "reversed": true
+      }
+    },
+    {
+      "id": "brendan-ella-27d",
+      "clue": "She can be spotted going back and forth in parallel lanes (4)",
+      "answer": "ELLA",
+      "setter": "Brendan",
+      "puzzleName": "Cryptic crossword No 30,115",
+      "clueNumber": "27d",
+      "date": "2026-09-18",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30115",
+      "definition": "She",
+      "defPosition": "start",
+      "node": "reversal",
+      "difficulty": 2,
+      "surfaceJoy": "Palindromic charm — going back inside 'parallel lanes'.",
+      "explanation": "Hidden reversed ('going back') in 'parALLEL Lanes' → ELLA ('She').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "parallel lanes",
+        "result": "ELLA",
+        "indicator": "going back",
+        "reversed": true
+      }
+    },
+    {
+      "id": "everyman-reed-1d",
+      "clue": "Does and bucks rampant in grass (4)",
+      "answer": "REED",
+      "setter": "Everyman",
+      "puzzleName": "Everyman crossword No 4,091",
+      "clueNumber": "1d",
+      "date": "2025-03-16",
+      "guardianUrl": "https://www.theguardian.com/crosswords/everyman/4091",
+      "definition": "grass",
+      "defPosition": "end",
+      "node": "reversal",
+      "difficulty": 1,
+      "surfaceJoy": "Does and bucks = DEER; 'rampant' flips them upwards in a Down clue.",
+      "explanation": "DEER ('Does and bucks') reversed ('rampant') → REED ('grass').",
+      "parse": {
+        "op": "reverse",
+        "inner": {
+          "op": "literal",
+          "text": "DEER",
+          "gloss": "Does and bucks"
+        },
+        "indicator": "rampant"
+      }
+    },
+    {
+      "id": "puck-emery-11a",
+      "clue": "Some 'iffy' remedies returned? On the surface, that's rough (5)",
+      "answer": "EMERY",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,383",
+      "clueNumber": "11a",
+      "date": "2021-03-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28383",
+      "definition": "that's rough",
+      "defPosition": "end",
+      "node": "reversal",
+      "difficulty": 2,
+      "surfaceJoy": "Puck winks at you with 'on the surface' while hiding sandpaper backwards.",
+      "explanation": "Hidden reversed ('Some … returned') in 'iffY REMEdies' → EMERY ('rough').",
+      "parse": {
+        "op": "hidden",
+        "fodder": "'iffy' remedies",
+        "result": "EMERY",
+        "indicator": "returned",
+        "reversed": true
+      }
+    },
+    {
+      "id": "picaroon-horse-8a",
+      "clue": "Equine speaking with a croaky voice (5)",
+      "answer": "HORSE",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "8a",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "Equine",
+      "defPosition": "start",
+      "node": "homophone",
+      "difficulty": 1,
+      "surfaceJoy": "Quick Cryptic classic — hear the sore throat?",
+      "explanation": "Sounds like ('speaking') HOARSE ('with a croaky voice') → HORSE ('Equine').",
+      "parse": {
+        "op": "homophone",
+        "soundsLike": "HOARSE",
+        "result": "HORSE",
+        "indicator": "speaking"
+      }
+    },
+    {
+      "id": "picaroon-stye-14a",
+      "clue": "Eye infection from filthy place, we’re told (4)",
+      "answer": "STYE",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "14a",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "Eye infection",
+      "defPosition": "start",
+      "node": "homophone",
+      "difficulty": 1,
+      "surfaceJoy": "Pigs and eyelids sound identical.",
+      "explanation": "Sounds like ('we’re told') STY ('filthy place') → STYE ('Eye infection').",
+      "parse": {
+        "op": "homophone",
+        "soundsLike": "STY",
+        "result": "STYE",
+        "indicator": "we're told"
+      }
+    },
+    {
+      "id": "picaroon-stationery-19a",
+      "clue": "Reporter’s still providing writing materials (10)",
+      "answer": "STATIONERY",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "19a",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "writing materials",
+      "defPosition": "end",
+      "node": "homophone",
+      "difficulty": 1,
+      "surfaceJoy": "The classic E vs A spelling trap turned into a smooth clue.",
+      "explanation": "Sounds like ('Reporter’s') STATIONARY ('still') → STATIONERY ('writing materials').",
+      "parse": {
+        "op": "homophone",
+        "soundsLike": "STATIONARY",
+        "result": "STATIONERY",
+        "indicator": "Reporter's"
+      }
+    },
+    {
+      "id": "picaroon-cheques-2d",
+      "clue": "By the sound of it, verifies payment orders (7)",
+      "answer": "CHEQUES",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "2d",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "payment orders",
+      "defPosition": "end",
+      "node": "homophone",
+      "difficulty": 1,
+      "surfaceJoy": "Friendly Quick Cryptic soundalike.",
+      "explanation": "Sounds like ('By the sound of it') CHECKS ('verifies') → CHEQUES ('payment orders').",
+      "parse": {
+        "op": "homophone",
+        "soundsLike": "CHECKS",
+        "result": "CHEQUES",
+        "indicator": "By the sound of it"
+      }
+    },
+    {
+      "id": "picaroon-guerillas-7d",
+      "clue": "In speech, apes irregular soldiers (9)",
+      "answer": "GUERILLAS",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "7d",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "irregular soldiers",
+      "defPosition": "end",
+      "node": "homophone",
+      "difficulty": 1,
+      "surfaceJoy": "Say 'apes' aloud and picture jungle fighters.",
+      "explanation": "Sounds like ('In speech') GORILLAS ('apes') → GUERILLAS ('irregular soldiers').",
+      "parse": {
+        "op": "homophone",
+        "soundsLike": "GORILLAS",
+        "result": "GUERILLAS",
+        "indicator": "In speech"
+      }
+    },
+    {
+      "id": "nutmeg-skull-7d",
+      "clue": "Head's row overheard (5)",
+      "answer": "SKULL",
+      "setter": "Nutmeg",
+      "puzzleName": "Cryptic crossword No 29,079",
+      "clueNumber": "7d",
+      "date": "2023-05-25",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29079",
+      "definition": "Head's",
+      "defPosition": "start",
+      "node": "homophone",
+      "difficulty": 2,
+      "surfaceJoy": "Three words! 'Row' as in rowing a boat (SCULL).",
+      "explanation": "Sounds like ('overheard') SCULL ('row') → SKULL ('Head').",
+      "parse": {
+        "op": "homophone",
+        "soundsLike": "SCULL",
+        "result": "SKULL",
+        "indicator": "overheard"
+      }
+    },
+    {
+      "id": "puck-reagan-21d",
+      "clue": "Sounds like fantastic gun for acting president (6)",
+      "answer": "REAGAN",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,790",
+      "clueNumber": "21d",
+      "date": "2022-06-22",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28790",
+      "definition": "acting president",
+      "defPosition": "end",
+      "node": "homophone",
+      "difficulty": 2,
+      "surfaceJoy": "Sci-fi pun on a former Hollywood actor turned president.",
+      "explanation": "Sounds like ('Sounds like') RAY GUN ('fantastic gun') → REAGAN ('acting president').",
+      "parse": {
+        "op": "homophone",
+        "soundsLike": "RAY GUN",
+        "result": "REAGAN",
+        "indicator": "Sounds like"
+      }
+    },
+    {
+      "id": "everyman-tide-25a",
+      "clue": "Sea’s movement even, you say? (4)",
+      "answer": "TIDE",
+      "setter": "Everyman",
+      "puzzleName": "Everyman crossword No 4,091",
+      "clueNumber": "25a",
+      "date": "2025-03-16",
+      "guardianUrl": "https://www.theguardian.com/crosswords/everyman/4091",
+      "definition": "Sea’s movement",
+      "defPosition": "start",
+      "node": "homophone",
+      "difficulty": 1,
+      "surfaceJoy": "Short, salty homophone.",
+      "explanation": "Sounds like ('you say') TIED ('even') → TIDE ('Sea’s movement').",
+      "parse": {
+        "op": "homophone",
+        "soundsLike": "TIED",
+        "result": "TIDE",
+        "indicator": "you say"
+      }
+    },
+    {
+      "id": "picaroon-icon-15d",
+      "clue": "The compiler with Tory person who’s venerated (4)",
+      "answer": "ICON",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "15d",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "person who’s venerated",
+      "defPosition": "end",
+      "node": "abbreviations",
+      "difficulty": 1,
+      "surfaceJoy": "Two Guardian staples side-by-side: 'The compiler' = I, 'Tory' = CON.",
+      "explanation": "I ('The compiler') + CON ('Tory', Conservative) → ICON.",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "abbrev",
+            "clueToken": "The compiler",
+            "value": "I",
+            "category": "setter self-reference"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "Tory",
+            "value": "CON",
+            "category": "politics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "carpathian-masked-1a",
+      "clue": "Disguised male questioned (6)",
+      "answer": "MASKED",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,075",
+      "clueNumber": "1a",
+      "date": "2026-08-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30075",
+      "definition": "Disguised",
+      "defPosition": "start",
+      "node": "abbreviations",
+      "difficulty": 1,
+      "surfaceJoy": "Three words — M ('male') + ASKED.",
+      "explanation": "M ('male') + ASKED ('questioned') → MASKED ('Disguised').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "abbrev",
+            "clueToken": "male",
+            "value": "M",
+            "category": "single letters"
+          },
+          {
+            "op": "literal",
+            "text": "ASKED",
+            "gloss": "questioned"
+          }
+        ]
+      }
+    },
+    {
+      "id": "carpathian-placard-13a",
+      "clue": "Bill quietly left a club? (7)",
+      "answer": "PLACARD",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,075",
+      "clueNumber": "13a",
+      "date": "2026-08-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30075",
+      "definition": "Bill",
+      "defPosition": "start",
+      "node": "abbreviations",
+      "difficulty": 2,
+      "surfaceJoy": "Music (P = quietly) + direction (L = left) + playing cards (a club = A CARD).",
+      "explanation": "P ('quietly', piano) + L ('left') + A + CARD ('club') → PLACARD ('Bill').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "abbrev",
+            "clueToken": "quietly",
+            "value": "P",
+            "category": "music"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "left",
+            "value": "L",
+            "category": "direction"
+          },
+          {
+            "op": "literal",
+            "text": "ACARD",
+            "gloss": "a club (card)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyman-chef-6a",
+      "clue": "Revolutionary, loud apron-wearer (4)",
+      "answer": "CHEF",
+      "setter": "Everyman",
+      "puzzleName": "Everyman crossword No 4,091",
+      "clueNumber": "6a",
+      "date": "2025-03-16",
+      "guardianUrl": "https://www.theguardian.com/crosswords/everyman/4091",
+      "definition": "apron-wearer",
+      "defPosition": "end",
+      "node": "abbreviations",
+      "difficulty": 2,
+      "surfaceJoy": "Che Guevara + musical 'forte' (F = loud) in four words!",
+      "explanation": "CHE ('Revolutionary') + F ('loud', forte) → CHEF ('apron-wearer').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "CHE",
+            "gloss": "Revolutionary"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "loud",
+            "value": "F",
+            "category": "music"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nutmeg-scamp-21a",
+      "clue": "Rascal's trick piano (5)",
+      "answer": "SCAMP",
+      "setter": "Nutmeg",
+      "puzzleName": "Cryptic crossword No 28,927",
+      "clueNumber": "21a",
+      "date": "2022-11-29",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28927",
+      "definition": "Rascal's",
+      "defPosition": "start",
+      "node": "abbreviations",
+      "difficulty": 1,
+      "surfaceJoy": "Three words: 'piano' is classic Guardian shorthand for P.",
+      "explanation": "SCAM ('trick') + P ('piano') → SCAMP ('Rascal').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "SCAM",
+            "gloss": "trick"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "piano",
+            "value": "P",
+            "category": "music"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puck-amigo-10a",
+      "clue": "Is Puck good? Ring a friend (5)",
+      "answer": "AMIGO",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,383",
+      "clueNumber": "10a",
+      "date": "2021-03-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28383",
+      "definition": "a friend",
+      "defPosition": "end",
+      "node": "abbreviations",
+      "difficulty": 2,
+      "surfaceJoy": "Puck asks about himself: 'Is Puck' = AM I, plus G (good) + O (ring)!",
+      "explanation": "AM I ('Is Puck') + G ('good') + O ('Ring') → AMIGO ('a friend').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "abbrev",
+            "clueToken": "Is Puck",
+            "value": "AMI",
+            "category": "setter self-reference"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "good",
+            "value": "G",
+            "category": "single letters"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "Ring",
+            "value": "O",
+            "category": "shape"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qaos-accurate-11a",
+      "clue": "A Catholic member of the clergy is faithful (8)",
+      "answer": "ACCURATE",
+      "setter": "Qaos",
+      "puzzleName": "Cryptic crossword No 30,084",
+      "clueNumber": "11a",
+      "date": "2026-08-13",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30084",
+      "definition": "faithful",
+      "defPosition": "end",
+      "node": "abbreviations",
+      "difficulty": 2,
+      "surfaceJoy": "Church abbreviations: C (Catholic) + CURATE (clergy).",
+      "explanation": "A + C ('Catholic') + CURATE ('member of the clergy') → ACCURATE ('faithful').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "A",
+            "gloss": "A"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "Catholic",
+            "value": "C",
+            "category": "church"
+          },
+          {
+            "op": "literal",
+            "text": "CURATE",
+            "gloss": "member of the clergy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "picaroon-insect-13a",
+      "clue": "Trendy school for cricket, for example (6)",
+      "answer": "INSECT",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "13a",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "cricket, for example",
+      "defPosition": "end",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "'Cricket, for example' defines by example — not the sport, the bug!",
+      "explanation": "IN ('Trendy') + SECT ('school') → INSECT ('cricket, for example').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "IN",
+            "gloss": "Trendy"
+          },
+          {
+            "op": "literal",
+            "text": "SECT",
+            "gloss": "school"
+          }
+        ]
+      }
+    },
+    {
+      "id": "picaroon-scampi-12d",
+      "clue": "Naughty child, one getting breaded seafood (6)",
+      "answer": "SCAMPI",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "12d",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "breaded seafood",
+      "defPosition": "end",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "Quick Cryptic charade + Roman numeral I.",
+      "explanation": "SCAMP ('Naughty child') + I ('one') → SCAMPI ('breaded seafood').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "SCAMP",
+            "gloss": "Naughty child"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "one",
+            "value": "I",
+            "category": "Roman numerals"
+          }
+        ]
+      }
+    },
+    {
+      "id": "araucaria-nowhere-12a",
+      "clue": "Utopia in this time and place (7)",
+      "answer": "NOWHERE",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 24,003",
+      "clueNumber": "12a",
+      "date": "2007-02-21",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/24003",
+      "definition": "Utopia",
+      "defPosition": "start",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "Greek etymology joke: Utopia literally means 'no place' (NOW + HERE)!",
+      "explanation": "NOW ('this time') + HERE ('place') → NOWHERE ('Utopia').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "NOW",
+            "gloss": "this time"
+          },
+          {
+            "op": "literal",
+            "text": "HERE",
+            "gloss": "place"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rufus-innovation-5d",
+      "clue": "Pub needs approval for modernisation (10)",
+      "answer": "INNOVATION",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "5d",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "modernisation",
+      "defPosition": "end",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "A cosy British pub receiving applause.",
+      "explanation": "INN ('Pub') + OVATION ('approval') → INNOVATION ('modernisation').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "INN",
+            "gloss": "Pub"
+          },
+          {
+            "op": "literal",
+            "text": "OVATION",
+            "gloss": "approval"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rufus-leash-23a",
+      "clue": "The French male remains in control (5)",
+      "answer": "LEASH",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,365",
+      "clueNumber": "23a",
+      "date": "2017-11-27",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27365",
+      "definition": "in control",
+      "defPosition": "end",
+      "node": "charade",
+      "difficulty": 2,
+      "surfaceJoy": "'The French' = LE, plus 'remains' = ASH.",
+      "explanation": "LE ('The French' masculine 'the') + ASH ('remains') → LEASH ('in control').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "abbrev",
+            "clueToken": "The French",
+            "value": "LE",
+            "category": "foreign words"
+          },
+          {
+            "op": "literal",
+            "text": "ASH",
+            "gloss": "remains"
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyman-chicago-19a",
+      "clue": "Musical fashionable in the past (7)",
+      "answer": "CHICAGO",
+      "setter": "Everyman",
+      "puzzleName": "Everyman crossword No 4,091",
+      "clueNumber": "19a",
+      "date": "2025-03-16",
+      "guardianUrl": "https://www.theguardian.com/crosswords/everyman/4091",
+      "definition": "Musical",
+      "defPosition": "start",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "Smooth five-word Broadway charade.",
+      "explanation": "CHIC ('fashionable') + AGO ('in the past') → CHICAGO ('Musical').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "CHIC",
+            "gloss": "fashionable"
+          },
+          {
+            "op": "literal",
+            "text": "AGO",
+            "gloss": "in the past"
+          }
+        ]
+      }
+    },
+    {
+      "id": "philistine-absent-15a",
+      "clue": "First couple of letters dispatched, so not here (6)",
+      "answer": "ABSENT",
+      "setter": "Philistine",
+      "puzzleName": "Cryptic crossword No 30,004",
+      "clueNumber": "15a",
+      "date": "2026-05-12",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30004",
+      "definition": "not here",
+      "defPosition": "end",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "'First couple of letters' = AB, literally!",
+      "explanation": "AB ('First couple of letters') + SENT ('dispatched') → ABSENT ('not here').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "AB",
+            "gloss": "First couple of letters"
+          },
+          {
+            "op": "literal",
+            "text": "SENT",
+            "gloss": "dispatched"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puck-deadeye-21a",
+      "clue": "Crack marksman departed with detective (7)",
+      "answer": "DEADEYE",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,383",
+      "clueNumber": "21a",
+      "date": "2021-03-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28383",
+      "definition": "Crack marksman",
+      "defPosition": "start",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "Noir detective surface: 'eye' = private eye.",
+      "explanation": "DEAD ('departed') + EYE ('detective') → DEADEYE ('Crack marksman').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "DEAD",
+            "gloss": "departed"
+          },
+          {
+            "op": "literal",
+            "text": "EYE",
+            "gloss": "detective"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vulcan-arose-9a",
+      "clue": "A national symbol came into being (5)",
+      "answer": "AROSE",
+      "setter": "Vulcan",
+      "puzzleName": "Cryptic crossword No 30,141",
+      "clueNumber": "9a",
+      "date": "2026-10-19",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30141",
+      "definition": "came into being",
+      "defPosition": "end",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "England's national flower is a rose — read it together!",
+      "explanation": "A + ROSE ('national symbol') → AROSE ('came into being').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "A",
+            "gloss": "A"
+          },
+          {
+            "op": "literal",
+            "text": "ROSE",
+            "gloss": "national symbol"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vulcan-awake-26a",
+      "clue": "Conscious of a solemn vigil (5)",
+      "answer": "AWAKE",
+      "setter": "Vulcan",
+      "puzzleName": "Cryptic crossword No 30,141",
+      "clueNumber": "26a",
+      "date": "2026-10-19",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30141",
+      "definition": "Conscious",
+      "defPosition": "start",
+      "node": "charade",
+      "difficulty": 1,
+      "surfaceJoy": "Clean Monday Vulcan twin to AROSE.",
+      "explanation": "A + WAKE ('solemn vigil') → AWAKE ('Conscious').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "A",
+            "gloss": "a"
+          },
+          {
+            "op": "literal",
+            "text": "WAKE",
+            "gloss": "solemn vigil"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rufus-irate-13a",
+      "clue": "Bad sailor losing his head, gets angry (5)",
+      "answer": "IRATE",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "13a",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "angry",
+      "defPosition": "end",
+      "node": "deletion",
+      "difficulty": 1,
+      "surfaceJoy": "Behead a pirate and you get a furious mood.",
+      "explanation": "PIRATE ('Bad sailor') minus its first letter ('losing his head') → IRATE ('angry').",
+      "parse": {
+        "op": "delete",
+        "from": {
+          "op": "literal",
+          "text": "PIRATE",
+          "gloss": "Bad sailor"
+        },
+        "mode": "first",
+        "indicator": "losing his head"
+      }
+    },
+    {
+      "id": "brendan-oaring-19d",
+      "clue": "Bellowing, losing head, and having a row (6)",
+      "answer": "OARING",
+      "setter": "Brendan",
+      "puzzleName": "Cryptic crossword No 30,071",
+      "clueNumber": "19d",
+      "date": "2026-07-29",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30071",
+      "definition": "having a row",
+      "defPosition": "end",
+      "node": "deletion",
+      "difficulty": 1,
+      "surfaceJoy": "'Having a row' shifts from an argument to rowing a boat!",
+      "explanation": "ROARING ('Bellowing') minus its first letter ('losing head') → OARING ('having a row').",
+      "parse": {
+        "op": "delete",
+        "from": {
+          "op": "literal",
+          "text": "ROARING",
+          "gloss": "Bellowing"
+        },
+        "mode": "first",
+        "indicator": "losing head"
+      }
+    },
+    {
+      "id": "tramp-expo-13a",
+      "clue": "Sexpot stripped for show (4)",
+      "answer": "EXPO",
+      "setter": "Tramp",
+      "puzzleName": "Cryptic crossword No 30,066",
+      "clueNumber": "13a",
+      "date": "2026-07-23",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30066",
+      "definition": "show",
+      "defPosition": "end",
+      "node": "deletion",
+      "difficulty": 2,
+      "surfaceJoy": "Four words! 'Stripped' removes the first and last letters (naked word).",
+      "explanation": "SEXPOT minus its outer letters ('stripped') → EXPO ('show').",
+      "parse": {
+        "op": "delete",
+        "from": {
+          "op": "literal",
+          "text": "SEXPOT",
+          "gloss": "Sexpot"
+        },
+        "mode": "ends",
+        "indicator": "stripped"
+      }
+    },
+    {
+      "id": "araucaria-lief-21a",
+      "clue": "Faith be dismissed, gladly (4)",
+      "answer": "LIEF",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 26,427",
+      "clueNumber": "21a",
+      "date": "2014-11-26",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/26427",
+      "definition": "gladly",
+      "defPosition": "end",
+      "node": "deletion",
+      "difficulty": 2,
+      "surfaceJoy": "Old poetic word ('lief') made by cutting 'be' out of 'belief'.",
+      "explanation": "BELIEF ('Faith') minus ('dismissed') BE → LIEF ('gladly').",
+      "parse": {
+        "op": "delete",
+        "from": {
+          "op": "literal",
+          "text": "BELIEF",
+          "gloss": "Faith"
+        },
+        "mode": "sub",
+        "remove": "BE",
+        "indicator": "dismissed"
+      }
+    },
+    {
+      "id": "rufus-donate-26a",
+      "clue": "Give fruit on entering (6)",
+      "answer": "DONATE",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,365",
+      "clueNumber": "26a",
+      "date": "2017-11-27",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27365",
+      "definition": "Give",
+      "defPosition": "start",
+      "node": "container",
+      "difficulty": 1,
+      "surfaceJoy": "Four words: tuck 'on' inside 'date'.",
+      "explanation": "ON inside ('entering') DATE ('fruit') → D(ON)ATE = DONATE ('Give').",
+      "parse": {
+        "op": "container",
+        "outer": {
+          "op": "literal",
+          "text": "DATE",
+          "gloss": "fruit"
+        },
+        "inner": {
+          "op": "literal",
+          "text": "ON",
+          "gloss": "on"
+        },
+        "at": 1,
+        "indicator": "entering"
+      }
+    },
+    {
+      "id": "brummie-maize-26a",
+      "clue": "Grass one put in labyrinth (5)",
+      "answer": "MAIZE",
+      "setter": "Brummie",
+      "puzzleName": "Cryptic crossword No 30,130",
+      "clueNumber": "26a",
+      "date": "2026-10-06",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30130",
+      "definition": "Grass",
+      "defPosition": "start",
+      "node": "container",
+      "difficulty": 1,
+      "surfaceJoy": "Botanical surprise: corn is a grass, and 'one' (I) enters a maze.",
+      "explanation": "I ('one') inside ('put in') MAZE ('labyrinth') → MA(I)ZE = MAIZE ('Grass').",
+      "parse": {
+        "op": "container",
+        "outer": {
+          "op": "literal",
+          "text": "MAZE",
+          "gloss": "labyrinth"
+        },
+        "inner": {
+          "op": "abbrev",
+          "clueToken": "one",
+          "value": "I",
+          "category": "Roman numerals"
+        },
+        "at": 2,
+        "indicator": "put in"
+      }
+    },
+    {
+      "id": "carpathian-statue-17a",
+      "clue": "Effigy of union’s leader embraced by nation (6)",
+      "answer": "STATUE",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,075",
+      "clueNumber": "17a",
+      "date": "2026-08-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30075",
+      "definition": "Effigy",
+      "defPosition": "start",
+      "node": "container",
+      "difficulty": 1,
+      "surfaceJoy": "'Embraced by' puts U ('union’s leader') neatly inside STATE.",
+      "explanation": "U ('union’s leader') inside ('embraced by') STATE ('nation') → STAT(U)E = STATUE.",
+      "parse": {
+        "op": "container",
+        "outer": {
+          "op": "literal",
+          "text": "STATE",
+          "gloss": "nation"
+        },
+        "inner": {
+          "op": "acrostic",
+          "words": [
+            "union's"
+          ],
+          "result": "U",
+          "indicator": "leader"
+        },
+        "at": 4,
+        "indicator": "embraced by"
+      }
+    },
+    {
+      "id": "philistine-toilet-14a",
+      "clue": "John is one outwardly for hire (6)",
+      "answer": "TOILET",
+      "setter": "Philistine",
+      "puzzleName": "Cryptic crossword No 30,004",
+      "clueNumber": "14a",
+      "date": "2026-05-12",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30004",
+      "definition": "John",
+      "defPosition": "start",
+      "node": "container",
+      "difficulty": 1,
+      "surfaceJoy": "'John' = loo, and 'for hire' = TO LET!",
+      "explanation": "I ('one') inside ('outwardly') TO LET ('for hire') → TO(I)LET = TOILET ('John').",
+      "parse": {
+        "op": "container",
+        "outer": {
+          "op": "literal",
+          "text": "TOLET",
+          "gloss": "for hire"
+        },
+        "inner": {
+          "op": "abbrev",
+          "clueToken": "one",
+          "value": "I",
+          "category": "Roman numerals"
+        },
+        "at": 2,
+        "indicator": "outwardly"
+      }
+    },
+    {
+      "id": "tramp-beat-19a",
+      "clue": "Risk money accepting a flutter (4)",
+      "answer": "BEAT",
+      "setter": "Tramp",
+      "puzzleName": "Cryptic crossword No 30,066",
+      "clueNumber": "19a",
+      "date": "2026-07-23",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30066",
+      "definition": "flutter",
+      "defPosition": "end",
+      "node": "container",
+      "difficulty": 1,
+      "surfaceJoy": "Gambling surface with a heartbeat finish.",
+      "explanation": "A inside ('accepting') BET ('Risk money') → BE(A)T = BEAT ('flutter').",
+      "parse": {
+        "op": "container",
+        "outer": {
+          "op": "literal",
+          "text": "BET",
+          "gloss": "Risk money"
+        },
+        "inner": {
+          "op": "literal",
+          "text": "A",
+          "gloss": "a"
+        },
+        "at": 2,
+        "indicator": "accepting"
+      }
+    },
+    {
+      "id": "picaroon-chick-18a",
+      "clue": "Little bird caught by American bumpkin (5)",
+      "answer": "CHICK",
+      "setter": "Picaroon",
+      "puzzleName": "Quick cryptic crossword No 20",
+      "clueNumber": "18a",
+      "date": "2024-08-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/quick-cryptic/20",
+      "definition": "Little bird",
+      "defPosition": "start",
+      "node": "abbreviations",
+      "difficulty": 1,
+      "surfaceJoy": "Cricket shorthand: C = 'caught'!",
+      "explanation": "C ('caught' in cricket) + HICK ('American bumpkin') → CHICK ('Little bird').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "abbrev",
+            "clueToken": "caught",
+            "value": "C",
+            "category": "cricket"
+          },
+          {
+            "op": "literal",
+            "text": "HICK",
+            "gloss": "American bumpkin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rufus-intelligence-11d",
+      "clue": "Military wit? (12)",
+      "answer": "INTELLIGENCE",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,365",
+      "clueNumber": "11d",
+      "date": "2017-11-27",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27365",
+      "definition": "Military wit?",
+      "defPosition": "whole",
+      "node": "cryptic-def",
+      "difficulty": 1,
+      "surfaceJoy": "Two words! Rufus's beloved dry brevity.",
+      "explanation": "Cryptic definition: Military information + wit/brains → INTELLIGENCE.",
+      "parse": {
+        "op": "cryptic_def",
+        "surface": "Military wit?",
+        "wordplayNote": "Double sense of military intelligence and sharp wit → INTELLIGENCE",
+        "result": "INTELLIGENCE"
+      }
+    },
+    {
+      "id": "rufus-goatherd-1a",
+      "clue": "His job involves looking after the kids (8)",
+      "answer": "GOATHERD",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,365",
+      "clueNumber": "1a",
+      "date": "2017-11-27",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27365",
+      "definition": "His job involves looking after the kids",
+      "defPosition": "whole",
+      "node": "cryptic-def",
+      "difficulty": 1,
+      "surfaceJoy": "Not a babysitter — 'kids' are young goats!",
+      "explanation": "Cryptic definition: 'kids' = young goats, tended by a GOATHERD.",
+      "parse": {
+        "op": "cryptic_def",
+        "surface": "His job involves looking after the kids",
+        "wordplayNote": "Punning on 'kids' (baby goats, not children) → GOATHERD",
+        "result": "GOATHERD"
+      }
+    },
+    {
+      "id": "brummie-depot-19a",
+      "clue": "Remove a plant from its container and store? (5)",
+      "answer": "DEPOT",
+      "setter": "Brummie",
+      "puzzleName": "Cryptic crossword No 30,130",
+      "clueNumber": "19a",
+      "date": "2026-10-06",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30130",
+      "definition": "Remove a plant from its container and store?",
+      "defPosition": "whole",
+      "node": "cryptic-def",
+      "difficulty": 2,
+      "surfaceJoy": "Gardeners de-pot a plant; railways use a DEPOT.",
+      "explanation": "Cryptic definition: 'de-pot' (remove from pot) and 'store' → DEPOT.",
+      "parse": {
+        "op": "cryptic_def",
+        "surface": "Remove a plant from its container and store?",
+        "wordplayNote": "Playful verb pun: DE-POT (unpot a plant) = DEPOT (store)",
+        "result": "DEPOT"
+      }
+    },
+    {
+      "id": "qaos-asinine-2d",
+      "clue": "Foolish like 1 + 9? (7)",
+      "answer": "ASININE",
+      "setter": "Qaos",
+      "puzzleName": "Cryptic crossword No 30,084",
+      "clueNumber": "2d",
+      "date": "2026-08-13",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30084",
+      "definition": "Foolish like 1 + 9?",
+      "defPosition": "whole",
+      "node": "cryptic-def",
+      "difficulty": 2,
+      "surfaceJoy": "Qaos's mathematical wit: 'like' = AS, 1 = I, 9 = NINE!",
+      "explanation": "AS ('like') + I ('1') + NINE ('9') → ASININE ('Foolish').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "AS",
+            "gloss": "like"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "1",
+            "value": "I",
+            "category": "Roman numerals"
+          },
+          {
+            "op": "literal",
+            "text": "NINE",
+            "gloss": "9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nutmeg-taxmen-20d",
+      "clue": "Revenue staff, no more than half score, Spooner says (6)",
+      "answer": "TAXMEN",
+      "setter": "Nutmeg",
+      "puzzleName": "Cryptic crossword No 28,927",
+      "clueNumber": "20d",
+      "date": "2022-11-29",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28927",
+      "definition": "Revenue staff",
+      "defPosition": "start",
+      "node": "spoonerism",
+      "difficulty": 2,
+      "surfaceJoy": "'No more than half score' = MAX TEN; swap the openings!",
+      "explanation": "Spoonerism of MAX TEN ('no more than half score') → TAX MEN → TAXMEN ('Revenue staff').",
+      "parse": {
+        "op": "spoonerism",
+        "phrase": "max ten",
+        "swapped": "tax men",
+        "result": "TAXMEN",
+        "indicator": "Spooner says"
+      }
+    },
+    {
+      "id": "puck-rosette-20d",
+      "clue": "Prize crossword compiler needing oxygen intake after cycling (7)",
+      "answer": "ROSETTE",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,451",
+      "clueNumber": "20d",
+      "date": "2021-05-21",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28451",
+      "definition": "Prize",
+      "defPosition": "start",
+      "node": "cycling",
+      "difficulty": 3,
+      "surfaceJoy": "Puck cycles SETTER + O ('oxygen') right into a prize ribbon!",
+      "explanation": "SETTER ('crossword compiler') + O ('oxygen') = SETTERO, cycled → ROSETTE ('Prize').",
+      "parse": {
+        "op": "cycle",
+        "inner": {
+          "op": "charade",
+          "parts": [
+            {
+              "op": "literal",
+              "text": "SETTER",
+              "gloss": "crossword compiler"
+            },
+            {
+              "op": "abbrev",
+              "clueToken": "oxygen",
+              "value": "O",
+              "category": "chemistry"
+            }
+          ]
+        },
+        "shift": 5,
+        "indicator": "cycling"
+      }
+    },
+    {
+      "id": "brummie-tonic-9a",
+      "clue": "Stimulant that’s popular in bed, perversely (5)",
+      "answer": "TONIC",
+      "setter": "Brummie",
+      "puzzleName": "Cryptic crossword No 30,130",
+      "clueNumber": "9a",
+      "date": "2026-10-06",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30130",
+      "definition": "Stimulant",
+      "defPosition": "start",
+      "node": "compound-container",
+      "difficulty": 2,
+      "surfaceJoy": "Put IN ('popular') inside COT ('bed'), then flip the whole thing!",
+      "explanation": "IN ('popular') inside COT ('bed') = CINOT, reversed ('perversely') → TONIC ('Stimulant').",
+      "parse": {
+        "op": "reverse",
+        "inner": {
+          "op": "container",
+          "outer": {
+            "op": "literal",
+            "text": "COT",
+            "gloss": "bed"
+          },
+          "inner": {
+            "op": "literal",
+            "text": "IN",
+            "gloss": "popular"
+          },
+          "at": 1,
+          "indicator": "in"
+        },
+        "indicator": "perversely"
+      }
+    },
+    {
+      "id": "nutmeg-cabin-21a",
+      "clue": "Sailor in action regularly dropped off here? (5)",
+      "answer": "CABIN",
+      "setter": "Nutmeg",
+      "puzzleName": "Cryptic crossword No 28,938",
+      "clueNumber": "21a",
+      "date": "2022-12-12",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28938",
+      "definition": "dropped off here?",
+      "defPosition": "end",
+      "node": "compound-container",
+      "difficulty": 3,
+      "surfaceJoy": "Sailor (AB) tucked inside alternate letters of 'action' (CIN)!",
+      "explanation": "AB ('Sailor') inside ('in') even letters ('regularly') of 'aCtIoN' (CIN) → C(AB)IN = CABIN.",
+      "parse": {
+        "op": "container",
+        "outer": {
+          "op": "alternation",
+          "fodder": "action",
+          "parity": "even",
+          "result": "CIN",
+          "indicator": "regularly"
+        },
+        "inner": {
+          "op": "abbrev",
+          "clueToken": "Sailor",
+          "value": "AB",
+          "category": "boats & sailing"
+        },
+        "at": 1,
+        "indicator": "in"
+      }
+    },
+    {
+      "id": "qaos-harry-21a",
+      "clue": "Prince arrived in Hungary on vacation (5)",
+      "answer": "HARRY",
+      "setter": "Qaos",
+      "puzzleName": "Cryptic crossword No 30,084",
+      "clueNumber": "21a",
+      "date": "2026-08-13",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30084",
+      "definition": "Prince",
+      "defPosition": "start",
+      "node": "compound-container",
+      "difficulty": 2,
+      "surfaceJoy": "'Hungary on vacation' empties the middle leaving H...Y.",
+      "explanation": "ARR ('arrived', timetable abbrev.) inside ('in') HY ('Hungary on vacation', outer letters) → H(ARR)Y = HARRY.",
+      "parse": {
+        "op": "container",
+        "outer": {
+          "op": "literal",
+          "text": "HY",
+          "gloss": "Hungary on vacation"
+        },
+        "inner": {
+          "op": "abbrev",
+          "clueToken": "arrived",
+          "value": "ARR",
+          "category": "trains"
+        },
+        "at": 1,
+        "indicator": "in"
+      }
+    },
+    {
+      "id": "tramp-stifle-7d",
+      "clue": "Squash flies all over the place with end of swat (6)",
+      "answer": "STIFLE",
+      "setter": "Tramp",
+      "puzzleName": "Cryptic crossword No 30,066",
+      "clueNumber": "7d",
+      "date": "2026-07-23",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30066",
+      "definition": "Squash",
+      "defPosition": "start",
+      "node": "compound-anagram",
+      "difficulty": 2,
+      "surfaceJoy": "Add the last letter of 'swat' (T) to 'flies', then jumble!",
+      "explanation": "Anagram ('all over the place') of FLIES + T ('end of swat') → STIFLE ('Squash').",
+      "parse": {
+        "op": "anagram",
+        "fodder": {
+          "op": "charade",
+          "parts": [
+            {
+              "op": "literal",
+              "text": "FLIES",
+              "gloss": "flies"
+            },
+            {
+              "op": "literal",
+              "text": "T",
+              "gloss": "end of swat"
+            }
+          ]
+        },
+        "result": "STIFLE",
+        "indicator": "all over the place"
+      }
+    },
+    {
+      "id": "puck-identical-9a",
+      "clue": "Papers can't lie? Wrong, just the same (9)",
+      "answer": "IDENTICAL",
+      "setter": "Puck",
+      "puzzleName": "Cryptic crossword No 28,383",
+      "clueNumber": "9a",
+      "date": "2021-03-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/28383",
+      "definition": "just the same",
+      "defPosition": "end",
+      "node": "compound-anagram",
+      "difficulty": 2,
+      "surfaceJoy": "'Papers' = ID, thrown into an anagram of 'can't lie'.",
+      "explanation": "Anagram ('Wrong') of ID ('Papers') + CANT LIE → IDENTICAL ('just the same').",
+      "parse": {
+        "op": "anagram",
+        "fodder": {
+          "op": "charade",
+          "parts": [
+            {
+              "op": "abbrev",
+              "clueToken": "Papers",
+              "value": "ID",
+              "category": "documents"
+            },
+            {
+              "op": "literal",
+              "text": "CANTLIE",
+              "gloss": "can't lie"
+            }
+          ]
+        },
+        "result": "IDENTICAL",
+        "indicator": "Wrong"
+      }
+    },
+    {
+      "id": "vlad-titmouse-3d",
+      "clue": "Singer Tom with suite trashed (8)",
+      "answer": "TITMOUSE",
+      "setter": "Vlad",
+      "puzzleName": "Cryptic crossword No 30,061",
+      "clueNumber": "3d",
+      "date": "2026-07-17",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30061",
+      "definition": "Singer",
+      "defPosition": "start",
+      "node": "compound-anagram",
+      "difficulty": 2,
+      "surfaceJoy": "'Singer' is a songbird! Anagram 'Tom' + 'suite'.",
+      "explanation": "Anagram ('trashed') of TOM + SUITE → TITMOUSE ('Singer').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Tom suite",
+        "result": "TITMOUSE",
+        "indicator": "trashed"
+      }
+    },
+    {
+      "id": "brendan-aimlessly-9a",
+      "clue": "Sly e-mails recycled without end (9)",
+      "answer": "AIMLESSLY",
+      "setter": "Brendan",
+      "puzzleName": "Cryptic crossword No 30,115",
+      "clueNumber": "9a",
+      "date": "2026-09-18",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30115",
+      "definition": "without end",
+      "defPosition": "end",
+      "node": "compound-anagram",
+      "difficulty": 2,
+      "surfaceJoy": "Office-inbox anagram: 'Sly e-mails'.",
+      "explanation": "Anagram ('recycled') of SLY EMAILS → AIMLESSLY ('without end').",
+      "parse": {
+        "op": "anagram",
+        "fodder": "Sly e-mails",
+        "result": "AIMLESSLY",
+        "indicator": "recycled"
+      }
+    },
+    {
+      "id": "araucaria-aesop-9a",
+      "clue": "Sit back alongside a storyteller (5)",
+      "answer": "AESOP",
+      "setter": "Araucaria",
+      "puzzleName": "Cryptic crossword No 26,427",
+      "clueNumber": "9a",
+      "date": "2014-11-26",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/26427",
+      "definition": "storyteller",
+      "defPosition": "end",
+      "node": "compound-charade",
+      "difficulty": 2,
+      "surfaceJoy": "Five words from Araucaria: A + POSE backwards.",
+      "explanation": "A ('a') + POSE ('Sit') reversed ('back') = ESOP → AESOP ('storyteller').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "A",
+            "gloss": "a"
+          },
+          {
+            "op": "reverse",
+            "inner": {
+              "op": "literal",
+              "text": "POSE",
+              "gloss": "Sit"
+            },
+            "indicator": "back"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rufus-defy-22d",
+      "clue": "Fed up youth's first to resist (4)",
+      "answer": "DEFY",
+      "setter": "Rufus",
+      "puzzleName": "Cryptic crossword No 27,359",
+      "clueNumber": "22d",
+      "date": "2017-11-20",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/27359",
+      "definition": "resist",
+      "defPosition": "end",
+      "node": "compound-charade",
+      "difficulty": 2,
+      "surfaceJoy": "Down clue: 'Fed up' reverses FED into DEF, followed by Y!",
+      "explanation": "FED reversed ('up' in a Down clue) = DEF + Y ('youth's first') → DEFY ('resist').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "reverse",
+            "inner": {
+              "op": "literal",
+              "text": "FED",
+              "gloss": "Fed"
+            },
+            "indicator": "up"
+          },
+          {
+            "op": "acrostic",
+            "words": [
+              "youth's"
+            ],
+            "result": "Y",
+            "indicator": "first"
+          }
+        ]
+      }
+    },
+    {
+      "id": "carpathian-turnip-15a",
+      "clue": "Root of change I proposed initially (6)",
+      "answer": "TURNIP",
+      "setter": "Carpathian",
+      "puzzleName": "Cryptic crossword No 30,075",
+      "clueNumber": "15a",
+      "date": "2026-08-03",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30075",
+      "definition": "Root",
+      "defPosition": "start",
+      "node": "compound-charade",
+      "difficulty": 1,
+      "surfaceJoy": "Clean three-piece charade with an initial letter at the end.",
+      "explanation": "TURN ('change') + I + P ('proposed initially') → TURNIP ('Root').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "literal",
+            "text": "TURN",
+            "gloss": "change"
+          },
+          {
+            "op": "literal",
+            "text": "I",
+            "gloss": "I"
+          },
+          {
+            "op": "acrostic",
+            "words": [
+              "proposed"
+            ],
+            "result": "P",
+            "indicator": "initially"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boatman-gape-26a",
+      "clue": "Stare at head of Guy the Gorilla? (4)",
+      "answer": "GAPE",
+      "setter": "Boatman",
+      "puzzleName": "Cryptic crossword No 29,714",
+      "clueNumber": "26a",
+      "date": "2025-06-06",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/29714",
+      "definition": "Stare",
+      "defPosition": "start",
+      "node": "compound-charade",
+      "difficulty": 1,
+      "surfaceJoy": "London Zoo's famous gorilla lending a quick charade.",
+      "explanation": "G ('head of Guy') + APE ('the Gorilla') → GAPE ('Stare').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "acrostic",
+            "words": [
+              "Guy"
+            ],
+            "result": "G",
+            "indicator": "head of"
+          },
+          {
+            "op": "literal",
+            "text": "APE",
+            "gloss": "the Gorilla"
+          }
+        ]
+      }
+    },
+    {
+      "id": "philistine-stupid-4a",
+      "clue": "Silly positions must be rejected – I would (6)",
+      "answer": "STUPID",
+      "setter": "Philistine",
+      "puzzleName": "Cryptic crossword No 30,004",
+      "clueNumber": "4a",
+      "date": "2026-05-12",
+      "guardianUrl": "https://www.theguardian.com/crosswords/cryptic/30004",
+      "definition": "Silly",
+      "defPosition": "start",
+      "node": "compound-charade",
+      "difficulty": 2,
+      "surfaceJoy": "'Positions must' = PUTS, flipped backwards before I'D!",
+      "explanation": "PUTS ('positions') reversed ('rejected') = STUP + ID ('I would') → STUPID ('Silly').",
+      "parse": {
+        "op": "charade",
+        "parts": [
+          {
+            "op": "reverse",
+            "inner": {
+              "op": "literal",
+              "text": "PUTS",
+              "gloss": "positions"
+            },
+            "indicator": "rejected"
+          },
+          {
+            "op": "abbrev",
+            "clueToken": "I would",
+            "value": "ID",
+            "category": "contraction"
           }
         ]
       }

@@ -28,7 +28,7 @@ test("Guardian syllabus Knowledge Graph is a valid acyclic DAG", () => {
 });
 
 test("every curated Guardian clue passes deterministic Ximenean parse-AST verification", () => {
-  expect(corpus.clues.length).toBeGreaterThanOrEqual(70);
+  expect(corpus.clues.length).toBeGreaterThanOrEqual(190);
   const errors = corpus.clues.flatMap(verifyClue);
   expect(errors).toEqual([]);
 
@@ -141,13 +141,13 @@ test("Joe Hudson anti-procrastination engine returns calm, non-shaming resets", 
   for (const f of NOW_FEELINGS) {
     for (const a of AVOIDED_FEELINGS) {
       const reset = buildDoubleBlindReset(f.id, a.id);
-      expect(reset.headline).toContain("Golden Algorithm");
-      expect(reset.viewReminder).toContain("VIEW");
+      expect(reset.loop).toContain("Golden Algorithm");
+      expect(reset.action).toContain("no cheating");
     }
   }
   expect(noShameMessage("Paul", 2)).toContain("shame");
-  expect(paceWhisper(10)).toContain("enjoy");
-  expect(paceWhisper(65)).toContain("1 minute up");
+  expect(paceWhisper(10)).toBe("");
+  expect(paceWhisper(65)).toContain("1 min up");
 });
 
 test("WORKBENCH_CSS upholds Emil Kowalski design invariants", () => {

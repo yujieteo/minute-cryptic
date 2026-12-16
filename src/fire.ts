@@ -29,6 +29,8 @@ export interface LearnerState {
   nodes: Record<NodeId, NodeMemory>;
   /** Recent clue IDs to avoid immediate repeats. */
   recentClueIds: string[];
+  /** Clue IDs solved by the learner (for exercise picker checkmarks). */
+  solvedClueIds: string[];
   /** Recent syllabus nodes to enforce interleaving (Ch. 19). */
   recentNodes: NodeId[];
   /** Recent setters to keep Guardian voices varied. */
@@ -88,6 +90,7 @@ export function createInitialState(): LearnerState {
     version: 1,
     nodes,
     recentClueIds: [],
+    solvedClueIds: [],
     recentNodes: [],
     recentSetters: [],
     totalExplicitReps: 0,
@@ -309,6 +312,9 @@ export function recordReview(
     version: state.version,
     nodes: nextNodes,
     recentClueIds: [clue.id, ...state.recentClueIds.filter((x) => x !== clue.id)].slice(0, 16),
+    solvedClueIds: outcome.passed
+      ? Array.from(new Set([...state.solvedClueIds, clue.id]))
+      : state.solvedClueIds,
     recentNodes: [clue.node, ...state.recentNodes].slice(0, 6),
     recentSetters: [clue.setter, ...state.recentSetters].slice(0, 6),
     totalExplicitReps: state.totalExplicitReps + 1,
